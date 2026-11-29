@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:35:51.728Z",
+  "generatedAt": "2026-11-29T14:36:44.861Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -363,6 +363,20 @@
       "name": "Nat Geo Kids",
       "videos": [
         {
+          "videoId": "QM2jXpoRiRs",
+          "title": "This Car is the Ultimate Rock Crawler 🛻 | Mad Scientists Full Episode | Nat Geo Kids",
+          "publishedAt": "2026-11-29T13:00:21Z",
+          "durationSeconds": 1358,
+          "thumbnail": "https://img.youtube.com/vi/QM2jXpoRiRs/hqdefault.jpg"
+        },
+        {
+          "videoId": "ir2JIqBoF5I",
+          "title": "The Strangest Creatures in the Ocean... They Look Like Aliens! 🐙 | Nat Geo Kids",
+          "publishedAt": "2026-11-28T15:00:21Z",
+          "durationSeconds": 180,
+          "thumbnail": "https://img.youtube.com/vi/ir2JIqBoF5I/hqdefault.jpg"
+        },
+        {
           "videoId": "OQbxWrbMX0U",
           "title": "3 Rescue Dogs Find Families to Be Thankful For 🐶💖 | Roman to the Rescue Compilation | Nat Geo Kids",
           "publishedAt": "2026-11-28T13:00:16Z",
@@ -557,20 +571,6 @@
           "publishedAt": "2026-10-29T12:00:37Z",
           "durationSeconds": 1609,
           "thumbnail": "https://img.youtube.com/vi/OFLJN2J0-l8/hqdefault.jpg"
-        },
-        {
-          "videoId": "l5OiIZeOtqs",
-          "title": "2 Hours of the World's Toughest Fixes 👷🏽👷🏽‍♀️ | Full Episode Compilation | Nat Geo Kids",
-          "publishedAt": "2026-10-26T12:00:39Z",
-          "durationSeconds": 7939,
-          "thumbnail": "https://img.youtube.com/vi/l5OiIZeOtqs/hqdefault.jpg"
-        },
-        {
-          "videoId": "iZooMGvvZdo",
-          "title": "Lost Treasures of Egypt Full Episode | Building the Pyramids | Nat Geo Kids",
-          "publishedAt": "2026-10-25T12:00:06Z",
-          "durationSeconds": 1773,
-          "thumbnail": "https://img.youtube.com/vi/iZooMGvvZdo/hqdefault.jpg"
         }
       ]
     },
@@ -578,6 +578,13 @@
       "channelId": "UCPlwvN0w4qFSP1FllALB92w",
       "name": "Numberblocks",
       "videos": [
+        {
+          "videoId": "PgYkGjw-qSE",
+          "title": "'Club Picnic' and More Numberblock Fun! | Learn to Count for Kids Compilation | Numberblocks",
+          "publishedAt": "2026-11-29T11:00:37Z",
+          "durationSeconds": 3495,
+          "thumbnail": "https://img.youtube.com/vi/PgYkGjw-qSE/hqdefault.jpg"
+        },
         {
           "videoId": "ZOiHh80n2EI",
           "title": "Rainy Day Recess Number Fun | 2 Hours - Learn to Count for Kids Compilation | Numberblocks",
@@ -780,13 +787,6 @@
           "publishedAt": "2026-10-11T11:00:06Z",
           "durationSeconds": 5638,
           "thumbnail": "https://img.youtube.com/vi/4PCLWIc9OYM/hqdefault.jpg"
-        },
-        {
-          "videoId": "nkYJhtF3trc",
-          "title": "Struggling with Math? Start Here! | Learn to Count for Kids | Number Cartoon | Numberblocks",
-          "publishedAt": "2026-10-10T10:00:21Z",
-          "durationSeconds": 6453,
-          "thumbnail": "https://img.youtube.com/vi/nkYJhtF3trc/hqdefault.jpg"
         }
       ]
     },
@@ -2091,6 +2091,13 @@
       "name": "Alphablocks",
       "videos": [
         {
+          "videoId": "1J2FsgEyl8M",
+          "title": "Who is Coming to Visit Alphaland? 🎅 | Learn to Read and Spell for Kids Compilation | Alphablocks",
+          "publishedAt": "2026-11-29T12:00:20Z",
+          "durationSeconds": 1246,
+          "thumbnail": "https://img.youtube.com/vi/1J2FsgEyl8M/hqdefault.jpg"
+        },
+        {
           "videoId": "rlUfhxTQdJA",
           "title": "Let's Get Ready for School Routine | Learn to Read and Spell for Kids Compilation | Alphablocks",
           "publishedAt": "2026-11-28T12:00:28Z",
@@ -2292,13 +2299,6 @@
           "publishedAt": "2026-09-25T11:00:04Z",
           "durationSeconds": 5295,
           "thumbnail": "https://img.youtube.com/vi/Wq5F4SDns4s/hqdefault.jpg"
-        },
-        {
-          "videoId": "Cm-of9p2-3I",
-          "title": "Long Vowels AU AW IR | Lesson Thirty - Phonics Made Easy | Alphablocks",
-          "publishedAt": "2026-09-20T11:00:27Z",
-          "durationSeconds": 988,
-          "thumbnail": "https://img.youtube.com/vi/Cm-of9p2-3I/hqdefault.jpg"
         }
       ]
     },
@@ -2955,6 +2955,13 @@
       "name": "Sheriff Labrador Vietnam",
       "videos": [
         {
+          "videoId": "8kNJqSiSKZ4",
+          "title": "❓ Bí ẩn quái vật sừng nhọn | Đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "publishedAt": "2026-11-29T12:13:40Z",
+          "durationSeconds": 892,
+          "thumbnail": "https://img.youtube.com/vi/8kNJqSiSKZ4/hqdefault.jpg"
+        },
+        {
           "videoId": "oQLGrXTtWig",
           "title": "⏰ Một buổi sáng đi học vội vàng | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
           "publishedAt": "2026-11-25T11:12:51Z",
@@ -3156,13 +3163,6 @@
           "publishedAt": "2026-09-15T10:50:26Z",
           "durationSeconds": 2658,
           "thumbnail": "https://img.youtube.com/vi/NBTVJQ_hox4/hqdefault.jpg"
-        },
-        {
-          "videoId": "a0sck8R72j4",
-          "title": "🪂 Cảnh sát trưởng từ trên trời rơi xuống | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
-          "publishedAt": "2026-09-12T02:15:06Z",
-          "durationSeconds": 921,
-          "thumbnail": "https://img.youtube.com/vi/a0sck8R72j4/hqdefault.jpg"
         }
       ]
     }
