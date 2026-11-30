@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:36:44.861Z",
+  "generatedAt": "2026-11-30T17:29:41.298Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -1659,6 +1659,13 @@
       "name": "StoryTime at Awnie's House",
       "videos": [
         {
+          "videoId": "B6X47kdbRRs",
+          "title": "4 Funny Christmas Stories for Kids Read Aloud🎄 | Christmas Mischief with Awnie",
+          "publishedAt": "2026-11-30T12:00:18Z",
+          "durationSeconds": 1108,
+          "thumbnail": "https://img.youtube.com/vi/B6X47kdbRRs/hqdefault.jpg"
+        },
+        {
           "videoId": "JzSHSWZYuyw",
           "title": "AS COOL AS IT GETS 🎁 Read Aloud for Kids | Can the Cool Bean Find the Perfect Gift?",
           "publishedAt": "2026-11-24T13:00:09Z",
@@ -1860,13 +1867,6 @@
           "publishedAt": "2026-04-23T12:00:57Z",
           "durationSeconds": 378,
           "thumbnail": "https://img.youtube.com/vi/XnuiVka6SvA/hqdefault.jpg"
-        },
-        {
-          "videoId": "y2TYgvmsKZQ",
-          "title": "SO MUCH SLIME! 🟢 Kids Book Read Aloud | A Super Sticky Story!",
-          "publishedAt": "2026-04-16T12:01:53Z",
-          "durationSeconds": 556,
-          "thumbnail": "https://img.youtube.com/vi/y2TYgvmsKZQ/hqdefault.jpg"
         }
       ]
     },
@@ -2955,6 +2955,13 @@
       "name": "Sheriff Labrador Vietnam",
       "videos": [
         {
+          "videoId": "Xx9wFurAXBs",
+          "title": "🌳 Thần cây | Đội cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "publishedAt": "2026-11-30T09:00:14Z",
+          "durationSeconds": 440,
+          "thumbnail": "https://img.youtube.com/vi/Xx9wFurAXBs/hqdefault.jpg"
+        },
+        {
           "videoId": "8kNJqSiSKZ4",
           "title": "❓ Bí ẩn quái vật sừng nhọn | Đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
           "publishedAt": "2026-11-29T12:13:40Z",
@@ -3156,13 +3163,6 @@
           "publishedAt": "2026-09-16T12:20:12Z",
           "durationSeconds": 733,
           "thumbnail": "https://img.youtube.com/vi/lHCCViRrtxQ/hqdefault.jpg"
-        },
-        {
-          "videoId": "NBTVJQ_hox4",
-          "title": "Dodo và chú Dobie lạc trên hoang đảo | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
-          "publishedAt": "2026-09-15T10:50:26Z",
-          "durationSeconds": 2658,
-          "thumbnail": "https://img.youtube.com/vi/NBTVJQ_hox4/hqdefault.jpg"
         }
       ]
     }
