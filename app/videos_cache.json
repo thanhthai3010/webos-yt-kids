@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:29:41.298Z",
+  "generatedAt": "2026-12-02T00:31:02.738Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -795,6 +795,13 @@
       "name": "Art for Kids Hub",
       "videos": [
         {
+          "videoId": "8g_6BC_MgZ0",
+          "title": "How To Draw A Christmas Teddy Bear",
+          "publishedAt": "2026-12-01T16:00:33Z",
+          "durationSeconds": 768,
+          "thumbnail": "https://img.youtube.com/vi/8g_6BC_MgZ0/hqdefault.jpg"
+        },
+        {
           "videoId": "BaFlk9rycFk",
           "title": "How To Draw A DJ Party Turkey Folding Surprise",
           "publishedAt": "2026-11-24T15:30:20Z",
@@ -996,13 +1003,6 @@
           "publishedAt": "2026-10-01T15:36:47Z",
           "durationSeconds": 588,
           "thumbnail": "https://img.youtube.com/vi/PrjGvyweh8w/hqdefault.jpg"
-        },
-        {
-          "videoId": "kQcBPgfPEJ8",
-          "title": "How To Draw A Haunted Monster Truck",
-          "publishedAt": "2026-09-28T16:07:51Z",
-          "durationSeconds": 660,
-          "thumbnail": "https://img.youtube.com/vi/kQcBPgfPEJ8/hqdefault.jpg"
         }
       ]
     },
@@ -2739,6 +2739,13 @@
       "name": "Peekaboo Kidz",
       "videos": [
         {
+          "videoId": "Q-cngszNqKk",
+          "title": "What If Earth Had Two Moons? 🌕| What Would Happen to Earth? | Science Explained | Dr. Binocs Show",
+          "publishedAt": "2026-12-01T12:30:27Z",
+          "durationSeconds": 386,
+          "thumbnail": "https://img.youtube.com/vi/Q-cngszNqKk/hqdefault.jpg"
+        },
+        {
           "videoId": "AjXd2ZRRENQ",
           "title": "What Are Platelets?🩸| How Do Platelets Help Stop Bleeding? | Human Blood Explained | Dr. Binocs",
           "publishedAt": "2026-11-27T12:30:03Z",
@@ -2940,13 +2947,6 @@
           "publishedAt": "2026-08-21T12:52:41Z",
           "durationSeconds": 356,
           "thumbnail": "https://img.youtube.com/vi/bf7FVEechEg/hqdefault.jpg"
-        },
-        {
-          "videoId": "kSCl9P_Jhz0",
-          "title": "Regeneration Superpower | What If Humans Could Regenerate Limbs? 🦎 | Limb Regeneration Explained",
-          "publishedAt": "2026-08-18T12:28:27Z",
-          "durationSeconds": 365,
-          "thumbnail": "https://img.youtube.com/vi/kSCl9P_Jhz0/hqdefault.jpg"
         }
       ]
     },
