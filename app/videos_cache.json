@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:31:02.738Z",
+  "generatedAt": "2026-12-03T05:41:27.906Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -795,6 +795,13 @@
       "name": "Art for Kids Hub",
       "videos": [
         {
+          "videoId": "0xyQK-nkevw",
+          "title": "1 Hour of Winter Drawing Fun! ❄️ Art Lessons for Kids",
+          "publishedAt": "2026-12-02T18:09:04Z",
+          "durationSeconds": 3808,
+          "thumbnail": "https://img.youtube.com/vi/0xyQK-nkevw/hqdefault.jpg"
+        },
+        {
           "videoId": "8g_6BC_MgZ0",
           "title": "How To Draw A Christmas Teddy Bear",
           "publishedAt": "2026-12-01T16:00:33Z",
@@ -996,13 +1003,6 @@
           "publishedAt": "2026-10-05T15:41:42Z",
           "durationSeconds": 448,
           "thumbnail": "https://img.youtube.com/vi/Y7c7avmlCnw/hqdefault.jpg"
-        },
-        {
-          "videoId": "PrjGvyweh8w",
-          "title": "How To Draw Marshall From PAW Patrol: The Dino Movie",
-          "publishedAt": "2026-10-01T15:36:47Z",
-          "durationSeconds": 588,
-          "thumbnail": "https://img.youtube.com/vi/PrjGvyweh8w/hqdefault.jpg"
         }
       ]
     },
