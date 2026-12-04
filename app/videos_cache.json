@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:41:27.906Z",
+  "generatedAt": "2026-12-04T06:24:43.095Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -215,18 +215,18 @@
           "thumbnail": "https://img.youtube.com/vi/qiptaQHQvxc/hqdefault.jpg"
         },
         {
-          "videoId": "OkfnV0BJEZA",
-          "title": "@Numberblocks- #BacktoSchool | Level Three | All the Best Fifteen Moments | FULL EPISODES",
-          "publishedAt": "2020-08-26T08:30:01Z",
-          "durationSeconds": 828,
-          "thumbnail": "https://img.youtube.com/vi/OkfnV0BJEZA/hqdefault.jpg"
-        },
-        {
           "videoId": "NIeZJbZG3D4",
           "title": "Multiplication for Kids Level 3 | Maths for Kids | Learn to count | @Numberblocks",
           "publishedAt": "2023-02-08T11:00:16Z",
           "durationSeconds": 562,
           "thumbnail": "https://img.youtube.com/vi/NIeZJbZG3D4/hqdefault.jpg"
+        },
+        {
+          "videoId": "OkfnV0BJEZA",
+          "title": "@Numberblocks- #BacktoSchool | Level Three | All the Best Fifteen Moments | FULL EPISODES",
+          "publishedAt": "2020-08-26T08:30:01Z",
+          "durationSeconds": 828,
+          "thumbnail": "https://img.youtube.com/vi/OkfnV0BJEZA/hqdefault.jpg"
         },
         {
           "videoId": "G9deKN3VAv4",
@@ -362,6 +362,13 @@
       "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
       "name": "Nat Geo Kids",
       "videos": [
+        {
+          "videoId": "2n6snKfQ6w8",
+          "title": "How Electric Guitars & Helicopters are Made in a Day  🎸🚁 | Compilation | Nat Geo Kids",
+          "publishedAt": "2026-12-03T13:00:39Z",
+          "durationSeconds": 2505,
+          "thumbnail": "https://img.youtube.com/vi/2n6snKfQ6w8/hqdefault.jpg"
+        },
         {
           "videoId": "QM2jXpoRiRs",
           "title": "This Car is the Ultimate Rock Crawler 🛻 | Mad Scientists Full Episode | Nat Geo Kids",
@@ -564,13 +571,6 @@
           "publishedAt": "2026-10-30T12:00:37Z",
           "durationSeconds": 1419,
           "thumbnail": "https://img.youtube.com/vi/svaGnbGxrs4/hqdefault.jpg"
-        },
-        {
-          "videoId": "OFLJN2J0-l8",
-          "title": "Craziest Animal Illusions | You're Called What?! | Nat Geo Kids",
-          "publishedAt": "2026-10-29T12:00:37Z",
-          "durationSeconds": 1609,
-          "thumbnail": "https://img.youtube.com/vi/OFLJN2J0-l8/hqdefault.jpg"
         }
       ]
     },
@@ -578,6 +578,13 @@
       "channelId": "UCPlwvN0w4qFSP1FllALB92w",
       "name": "Numberblocks",
       "videos": [
+        {
+          "videoId": "ez-7TIoReq8",
+          "title": "The Great Numberblocks Advent Calendar! | Learn to Count for Kids | Number Cartoon | Numberblocks",
+          "publishedAt": "2026-12-03T12:00:23Z",
+          "durationSeconds": 4122,
+          "thumbnail": "https://img.youtube.com/vi/ez-7TIoReq8/hqdefault.jpg"
+        },
         {
           "videoId": "PgYkGjw-qSE",
           "title": "'Club Picnic' and More Numberblock Fun! | Learn to Count for Kids Compilation | Numberblocks",
@@ -780,13 +787,6 @@
           "publishedAt": "2026-10-15T10:00:17Z",
           "durationSeconds": 5112,
           "thumbnail": "https://img.youtube.com/vi/Jk9hlntqsWA/hqdefault.jpg"
-        },
-        {
-          "videoId": "4PCLWIc9OYM",
-          "title": "Numberblock One's Spooky Counting Adventure! | Spooky Number Cartoon Compilation | Numberblocks",
-          "publishedAt": "2026-10-11T11:00:06Z",
-          "durationSeconds": 5638,
-          "thumbnail": "https://img.youtube.com/vi/4PCLWIc9OYM/hqdefault.jpg"
         }
       ]
     },
@@ -1227,6 +1227,13 @@
       "name": "Vooks - Stories for Kids",
       "videos": [
         {
+          "videoId": "_UUnWdoqnGk",
+          "title": "Jasper G and the Gratitude Jamboree! | Read Aloud Kids Book | Vooks Narrated Storybooks",
+          "publishedAt": "2026-12-03T13:00:18Z",
+          "durationSeconds": 367,
+          "thumbnail": "https://img.youtube.com/vi/_UUnWdoqnGk/hqdefault.jpg"
+        },
+        {
           "videoId": "P0j42-rY5mA",
           "title": "Koko the Kangaroo and the Big-Hearted Belongings! | Read Aloud Kids Book | Vooks Narrated Storybooks",
           "publishedAt": "2026-11-05T13:00:20Z",
@@ -1428,13 +1435,6 @@
           "publishedAt": "2025-03-29T13:56:02Z",
           "durationSeconds": 265,
           "thumbnail": "https://img.youtube.com/vi/gMZvxbKIV3k/hqdefault.jpg"
-        },
-        {
-          "videoId": "BSGtEUrw7mY",
-          "title": "Friendship Stories for Kids! | Read Aloud Kids Books | Vooks Narrated Storybooks",
-          "publishedAt": "2025-03-05T13:00:27Z",
-          "durationSeconds": 10438,
-          "thumbnail": "https://img.youtube.com/vi/BSGtEUrw7mY/hqdefault.jpg"
         }
       ]
     },
@@ -2754,7 +2754,7 @@
         },
         {
           "videoId": "ZGkzy1MMHFM",
-          "title": "Winter Mysteries & Disasters | Chilling Facts That Will Shock You | Snowflakes, Winter Storms & more",
+          "title": "Winter Related Facts for Kids | How to Survive Winter? | Snowflakes, Winter Storms & more",
           "publishedAt": "2026-11-24T12:30:15Z",
           "durationSeconds": 2105,
           "thumbnail": "https://img.youtube.com/vi/ZGkzy1MMHFM/hqdefault.jpg"
