@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:45:17.078Z",
+  "generatedAt": "2026-12-06T14:44:20.188Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -363,6 +363,20 @@
       "name": "Nat Geo Kids",
       "videos": [
         {
+          "videoId": "0QZpUKDAWYM",
+          "title": "Finding Treasure in Ancient Egypt 🐪 | Lost Treasures of Egypt Full Episode | Nat Geo Kids",
+          "publishedAt": "2026-12-06T13:00:33Z",
+          "durationSeconds": 2475,
+          "thumbnail": "https://img.youtube.com/vi/0QZpUKDAWYM/hqdefault.jpg"
+        },
+        {
+          "videoId": "oOLDIXq5n7k",
+          "title": "Nature's Ultimate Hide & Seek Masters! 🦎 Can You Spot Them All? | Nat Geo Kids",
+          "publishedAt": "2026-12-05T15:00:21Z",
+          "durationSeconds": 238,
+          "thumbnail": "https://img.youtube.com/vi/oOLDIXq5n7k/hqdefault.jpg"
+        },
+        {
           "videoId": "WY-Ozrq29VY",
           "title": "Every Whoa Factor Episode 🦁🐘🦓 | Fun Animal Facts Compilation | Nat Geo Kids",
           "publishedAt": "2026-12-05T13:00:39Z",
@@ -557,20 +571,6 @@
           "publishedAt": "2026-10-31T19:00:09Z",
           "durationSeconds": 99,
           "thumbnail": "https://img.youtube.com/vi/lT3AZws4JvE/hqdefault.jpg"
-        },
-        {
-          "videoId": "PZ5ZJYuD1vw",
-          "title": "How does a Beaver build a Dam and a Lodge? 🦫 Animal Card Quest | Nat Geo Kids",
-          "publishedAt": "2026-10-31T16:00:18Z",
-          "durationSeconds": 362,
-          "thumbnail": "https://img.youtube.com/vi/PZ5ZJYuD1vw/hqdefault.jpg"
-        },
-        {
-          "videoId": "QNzpynjWGcw",
-          "title": "Kids React to Slippery Slimy Creepy Crawly Animals! | Nat Geo Kids",
-          "publishedAt": "2026-10-31T14:00:31Z",
-          "durationSeconds": 73,
-          "thumbnail": "https://img.youtube.com/vi/QNzpynjWGcw/hqdefault.jpg"
         }
       ]
     },
@@ -578,6 +578,13 @@
       "channelId": "UCPlwvN0w4qFSP1FllALB92w",
       "name": "Numberblocks",
       "videos": [
+        {
+          "videoId": "6gX1p2ayT4c",
+          "title": "The Amazing Nine Enders - What Comes Next? | Learn to Count for Kids | Number Cartoon | Numberblocks",
+          "publishedAt": "2026-12-06T11:00:01Z",
+          "durationSeconds": 3806,
+          "thumbnail": "https://img.youtube.com/vi/6gX1p2ayT4c/hqdefault.jpg"
+        },
         {
           "videoId": "grg2RYdqsN0",
           "title": "The Happy Holidays Numberblocks Special | Learn to Count for Kids | Number Cartoon | Numberblocks",
@@ -780,13 +787,6 @@
           "publishedAt": "2026-10-18T10:00:28Z",
           "durationSeconds": 3154,
           "thumbnail": "https://img.youtube.com/vi/6PIMATLRo_U/hqdefault.jpg"
-        },
-        {
-          "videoId": "iWn4EUZ3tLM",
-          "title": "Captain Hex Beards Return! | Halloween Math for Kids Compilation | Numberblocks",
-          "publishedAt": "2026-10-17T10:00:26Z",
-          "durationSeconds": 3671,
-          "thumbnail": "https://img.youtube.com/vi/iWn4EUZ3tLM/hqdefault.jpg"
         }
       ]
     },
@@ -2091,6 +2091,13 @@
       "name": "Alphablocks",
       "videos": [
         {
+          "videoId": "pgwYlZSHA-A",
+          "title": "Frosty Day Reading for Kids | Learn to Read and Spell for Kids Compilation | Alphablocks",
+          "publishedAt": "2026-12-06T12:00:04Z",
+          "durationSeconds": 1711,
+          "thumbnail": "https://img.youtube.com/vi/pgwYlZSHA-A/hqdefault.jpg"
+        },
+        {
           "videoId": "2X7K01GSN6A",
           "title": "How to Spell Christmas Themed Words! | Learn to Read and Spell for Kids Compilation | Alphablocks",
           "publishedAt": "2026-12-05T12:00:07Z",
@@ -2292,13 +2299,6 @@
           "publishedAt": "2026-10-02T11:00:26Z",
           "durationSeconds": 4755,
           "thumbnail": "https://img.youtube.com/vi/1gJpAU6MufY/hqdefault.jpg"
-        },
-        {
-          "videoId": "SbwgW4cHmqY",
-          "title": "Long Vowels OU OY Y | Lesson Thirty - Phonics Made Easy | Alphablocks",
-          "publishedAt": "2026-09-27T11:00:00Z",
-          "durationSeconds": 1256,
-          "thumbnail": "https://img.youtube.com/vi/SbwgW4cHmqY/hqdefault.jpg"
         }
       ]
     },
@@ -2955,6 +2955,13 @@
       "name": "Sheriff Labrador Vietnam",
       "videos": [
         {
+          "videoId": "GJuHh6YgTGY",
+          "title": "🛶 Cuộc phiêu lưu hoang dã | Đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "publishedAt": "2026-12-06T11:11:34Z",
+          "durationSeconds": 686,
+          "thumbnail": "https://img.youtube.com/vi/GJuHh6YgTGY/hqdefault.jpg"
+        },
+        {
           "videoId": "Xx9wFurAXBs",
           "title": "🌳 Thần cây | Đội cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
           "publishedAt": "2026-11-30T09:00:14Z",
@@ -3156,13 +3163,6 @@
           "publishedAt": "2026-09-18T11:19:34Z",
           "durationSeconds": 713,
           "thumbnail": "https://img.youtube.com/vi/Y3gKRf0NbHQ/hqdefault.jpg"
-        },
-        {
-          "videoId": "lHCCViRrtxQ",
-          "title": "🚢 Dodo làm thuyền trưởng nhí | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
-          "publishedAt": "2026-09-16T12:20:12Z",
-          "durationSeconds": 733,
-          "thumbnail": "https://img.youtube.com/vi/lHCCViRrtxQ/hqdefault.jpg"
         }
       ]
     }
