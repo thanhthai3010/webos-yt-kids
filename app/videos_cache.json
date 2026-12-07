@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:44:20.188Z",
+  "generatedAt": "2026-12-07T17:38:10.092Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -2740,7 +2740,7 @@
       "videos": [
         {
           "videoId": "Au7BadsQKug",
-          "title": "Why We Need Dung Beetles | Amazing Facts About Incredible Creatures | Dr. Binocs Show",
+          "title": "Why We Need Dung Beetles? | Amazing Facts About Incredible Creatures | Dr. Binocs Show",
           "publishedAt": "2026-12-04T12:30:02Z",
           "durationSeconds": 373,
           "thumbnail": "https://img.youtube.com/vi/Au7BadsQKug/hqdefault.jpg"
@@ -2955,6 +2955,13 @@
       "name": "Sheriff Labrador Vietnam",
       "videos": [
         {
+          "videoId": "nZK8xOvyhmk",
+          "title": "🌳 Tầng nhà biến mất | Cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "publishedAt": "2026-12-07T09:00:25Z",
+          "durationSeconds": 766,
+          "thumbnail": "https://img.youtube.com/vi/nZK8xOvyhmk/hqdefault.jpg"
+        },
+        {
           "videoId": "GJuHh6YgTGY",
           "title": "🛶 Cuộc phiêu lưu hoang dã | Đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
           "publishedAt": "2026-12-06T11:11:34Z",
@@ -3156,13 +3163,6 @@
           "publishedAt": "2026-09-23T09:00:05Z",
           "durationSeconds": 396,
           "thumbnail": "https://img.youtube.com/vi/ko3li7HDJJw/hqdefault.jpg"
-        },
-        {
-          "videoId": "Y3gKRf0NbHQ",
-          "title": "☯ Buổi tập Kung-Fu theo CST Cane Corso | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
-          "publishedAt": "2026-09-18T11:19:34Z",
-          "durationSeconds": 713,
-          "thumbnail": "https://img.youtube.com/vi/Y3gKRf0NbHQ/hqdefault.jpg"
         }
       ]
     }
