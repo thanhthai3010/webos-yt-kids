@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:38:10.092Z",
+  "generatedAt": "2026-12-08T17:15:07.351Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -795,6 +795,13 @@
       "name": "Art for Kids Hub",
       "videos": [
         {
+          "videoId": "m5DxBFIfw_k",
+          "title": "1 Hour of Christmas Drawing Fun! 🎄 8 Art Lessons for Kids",
+          "publishedAt": "2026-12-07T22:48:52Z",
+          "durationSeconds": 4256,
+          "thumbnail": "https://img.youtube.com/vi/m5DxBFIfw_k/hqdefault.jpg"
+        },
+        {
           "videoId": "VBpTerm0YpY",
           "title": "How To Draw A Funny Christmas Cactus",
           "publishedAt": "2026-12-04T16:00:39Z",
@@ -996,13 +1003,6 @@
           "publishedAt": "2026-10-07T15:00:19Z",
           "durationSeconds": 690,
           "thumbnail": "https://img.youtube.com/vi/k6RHLmAL-NU/hqdefault.jpg"
-        },
-        {
-          "videoId": "7tylcOBB2Ts",
-          "title": "How To Draw A Skateboarding Skeleton",
-          "publishedAt": "2026-10-06T15:00:32Z",
-          "durationSeconds": 567,
-          "thumbnail": "https://img.youtube.com/vi/7tylcOBB2Ts/hqdefault.jpg"
         }
       ]
     },
@@ -1659,6 +1659,13 @@
       "name": "StoryTime at Awnie's House",
       "videos": [
         {
+          "videoId": "OF51gNtPu3w",
+          "title": "Rudolph Has a Sister?! 🦌 THE NAUGHTIEST REINDEER | Funny Read Aloud with Awnie",
+          "publishedAt": "2026-12-08T13:00:16Z",
+          "durationSeconds": 523,
+          "thumbnail": "https://img.youtube.com/vi/OF51gNtPu3w/hqdefault.jpg"
+        },
+        {
           "videoId": "B6X47kdbRRs",
           "title": "4 Funny Christmas Stories for Kids Read Aloud🎄 | Christmas Mischief with Awnie",
           "publishedAt": "2026-11-30T12:00:18Z",
@@ -1860,13 +1867,6 @@
           "publishedAt": "2026-04-30T12:01:43Z",
           "durationSeconds": 444,
           "thumbnail": "https://img.youtube.com/vi/tW9fwzMiT8g/hqdefault.jpg"
-        },
-        {
-          "videoId": "XnuiVka6SvA",
-          "title": "FAMILY OF SECRETS Read Aloud for Kids 📚 | Body Safety Book for Children | Safe vs Unsafe Secrets",
-          "publishedAt": "2026-04-23T12:00:57Z",
-          "durationSeconds": 378,
-          "thumbnail": "https://img.youtube.com/vi/XnuiVka6SvA/hqdefault.jpg"
         }
       ]
     },
@@ -2739,6 +2739,13 @@
       "name": "Peekaboo Kidz",
       "videos": [
         {
+          "videoId": "I8JsO1K9oh8",
+          "title": "What Happens If You Never Clean Your Nose? 😱 | Why Is Nose Cleaning Important? | Dr. Binocs Show",
+          "publishedAt": "2026-12-08T12:28:53Z",
+          "durationSeconds": 375,
+          "thumbnail": "https://img.youtube.com/vi/I8JsO1K9oh8/hqdefault.jpg"
+        },
+        {
           "videoId": "Au7BadsQKug",
           "title": "Why We Need Dung Beetles? | Amazing Facts About Incredible Creatures | Dr. Binocs Show",
           "publishedAt": "2026-12-04T12:30:02Z",
@@ -2940,13 +2947,6 @@
           "publishedAt": "2026-08-28T12:30:24Z",
           "durationSeconds": 342,
           "thumbnail": "https://img.youtube.com/vi/GLCUztzlxAs/hqdefault.jpg"
-        },
-        {
-          "videoId": "tcgM0Et68R4",
-          "title": "Deadliest Fish | Most Dangerous Ocean Animals | Stonefish, Piranha, Shark, Stingrays and more",
-          "publishedAt": "2026-08-25T12:30:26Z",
-          "durationSeconds": 2031,
-          "thumbnail": "https://img.youtube.com/vi/tcgM0Et68R4/hqdefault.jpg"
         }
       ]
     },
@@ -2954,6 +2954,13 @@
       "channelId": "UC5_mjTuvrZpDX34CZvqfQ9Q",
       "name": "Sheriff Labrador Vietnam",
       "videos": [
+        {
+          "videoId": "RU41_PfRm6w",
+          "title": "🔥Thử thách nóng lạnh | Cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "publishedAt": "2026-12-08T09:00:04Z",
+          "durationSeconds": 2748,
+          "thumbnail": "https://img.youtube.com/vi/RU41_PfRm6w/hqdefault.jpg"
+        },
         {
           "videoId": "nZK8xOvyhmk",
           "title": "🌳 Tầng nhà biến mất | Cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
@@ -3156,13 +3163,6 @@
           "publishedAt": "2026-09-24T09:00:32Z",
           "durationSeconds": 2741,
           "thumbnail": "https://img.youtube.com/vi/PbjviJb7VCE/hqdefault.jpg"
-        },
-        {
-          "videoId": "ko3li7HDJJw",
-          "title": "🦴 Công thức bị đánh cắp (Phần 1) | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
-          "publishedAt": "2026-09-23T09:00:05Z",
-          "durationSeconds": 396,
-          "thumbnail": "https://img.youtube.com/vi/ko3li7HDJJw/hqdefault.jpg"
         }
       ]
     }
