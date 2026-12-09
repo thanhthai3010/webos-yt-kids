@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:15:07.351Z",
+  "generatedAt": "2026-12-09T19:29:24.817Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -363,6 +363,13 @@
       "name": "Nat Geo Kids",
       "videos": [
         {
+          "videoId": "zOyqYla_0qY",
+          "title": "AD | Hunt for Buried Treasure with a Metal Detector Starter Kit ✨ | Nat Geo Kids",
+          "publishedAt": "2026-12-08T18:00:11Z",
+          "durationSeconds": 113,
+          "thumbnail": "https://img.youtube.com/vi/zOyqYla_0qY/hqdefault.jpg"
+        },
+        {
           "videoId": "0QZpUKDAWYM",
           "title": "Finding Treasure in Ancient Egypt 🐪 | Lost Treasures of Egypt Full Episode | Nat Geo Kids",
           "publishedAt": "2026-12-06T13:00:33Z",
@@ -564,13 +571,6 @@
           "publishedAt": "2026-11-01T13:00:01Z",
           "durationSeconds": 2498,
           "thumbnail": "https://img.youtube.com/vi/5rYfZXlqLvM/hqdefault.jpg"
-        },
-        {
-          "videoId": "lT3AZws4JvE",
-          "title": "AD | Prepare for lift-off with the National Geographic Light-Up Air Rockets 🚀 | Nat Geo Kids",
-          "publishedAt": "2026-10-31T19:00:09Z",
-          "durationSeconds": 99,
-          "thumbnail": "https://img.youtube.com/vi/lT3AZws4JvE/hqdefault.jpg"
         }
       ]
     },
