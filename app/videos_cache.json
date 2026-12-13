@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:07:02.357Z",
+  "generatedAt": "2026-12-13T20:26:38.191Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -363,6 +363,13 @@
       "name": "Nat Geo Kids",
       "videos": [
         {
+          "videoId": "5USid12glmI",
+          "title": "Funniest Pets and Wildlife 🤣 | AFV: Animal Edition Full Episode | Nat Geo Kids",
+          "publishedAt": "2026-12-13T13:00:36Z",
+          "durationSeconds": 2651,
+          "thumbnail": "https://img.youtube.com/vi/5USid12glmI/hqdefault.jpg"
+        },
+        {
           "videoId": "Bh9CiVuFFmA",
           "title": "Wildest Animals of America's National Parks! 🦬🐊 Animal Facts for Kids | Nat Geo Kids",
           "publishedAt": "2026-12-12T15:00:11Z",
@@ -564,13 +571,6 @@
           "publishedAt": "2026-11-06T20:00:22Z",
           "durationSeconds": 147,
           "thumbnail": "https://img.youtube.com/vi/F9aEoQeLkD0/hqdefault.jpg"
-        },
-        {
-          "videoId": "7J1VXQ--ElA",
-          "title": "The First Mummy in Egypt | Greeking Out Podcast | S5 E6 FULL EP | Nat Geo Kids",
-          "publishedAt": "2026-11-06T13:00:39Z",
-          "durationSeconds": 1137,
-          "thumbnail": "https://img.youtube.com/vi/7J1VXQ--ElA/hqdefault.jpg"
         }
       ]
     },
@@ -578,6 +578,13 @@
       "channelId": "UCPlwvN0w4qFSP1FllALB92w",
       "name": "Numberblocks",
       "videos": [
+        {
+          "videoId": "pwKf-RcIJ2o",
+          "title": "Number Quests for the Christmas Treasure | Learn to Count for Kids Compilation | Numberblocks",
+          "publishedAt": "2026-12-13T12:00:19Z",
+          "durationSeconds": 4682,
+          "thumbnail": "https://img.youtube.com/vi/pwKf-RcIJ2o/hqdefault.jpg"
+        },
         {
           "videoId": "-Kot3ZNWhrs",
           "title": "Happy Hanukkah from the Numberblocks Mega Marathon! | 123 Learn to Count for Kids | Numberblocks",
@@ -780,13 +787,6 @@
           "publishedAt": "2026-10-25T11:00:05Z",
           "durationSeconds": 4073,
           "thumbnail": "https://img.youtube.com/vi/4z0jCz7e_s4/hqdefault.jpg"
-        },
-        {
-          "videoId": "T-C1wF41baU",
-          "title": "Halloween Holiday Homework Help | Halloween Math for Kids Compilation | Numberblocks",
-          "publishedAt": "2026-10-24T11:00:20Z",
-          "durationSeconds": 4851,
-          "thumbnail": "https://img.youtube.com/vi/T-C1wF41baU/hqdefault.jpg"
         }
       ]
     },
@@ -2091,6 +2091,13 @@
       "name": "Alphablocks",
       "videos": [
         {
+          "videoId": "8VViwwmkpAE",
+          "title": "Christmas Spelling Songs to Help You Read | Learn to Read & Spell for Kids Compilation | Alphablocks",
+          "publishedAt": "2026-12-13T11:00:17Z",
+          "durationSeconds": 1368,
+          "thumbnail": "https://img.youtube.com/vi/8VViwwmkpAE/hqdefault.jpg"
+        },
+        {
           "videoId": "qDaBMSYJqFA",
           "title": "A Happy Hanukkah from the Alphablocks | Learn to Read and Spell for Kids Compilation | Alphablocks",
           "publishedAt": "2026-12-12T12:00:23Z",
@@ -2292,13 +2299,6 @@
           "publishedAt": "2026-10-09T11:00:40Z",
           "durationSeconds": 3825,
           "thumbnail": "https://img.youtube.com/vi/nuD1XSIDcO4/hqdefault.jpg"
-        },
-        {
-          "videoId": "X9N_DVNFwIY",
-          "title": "Baby's First Alphabet | Learn to Read and Spell for Kids Compilation | Alphablocks",
-          "publishedAt": "2026-10-04T11:00:34Z",
-          "durationSeconds": 2059,
-          "thumbnail": "https://img.youtube.com/vi/X9N_DVNFwIY/hqdefault.jpg"
         }
       ]
     },
