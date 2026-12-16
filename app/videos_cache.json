@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:38:33.059Z",
+  "generatedAt": "2026-12-16T16:21:16.827Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -363,6 +363,13 @@
       "name": "Nat Geo Kids",
       "videos": [
         {
+          "videoId": "CAh9fn423hI",
+          "title": "Amazing Animal Adventures Around the World! | Jack Hanna's Passport Full Episode | Nat Geo Kids",
+          "publishedAt": "2026-12-16T13:00:11Z",
+          "durationSeconds": 1196,
+          "thumbnail": "https://img.youtube.com/vi/CAh9fn423hI/hqdefault.jpg"
+        },
+        {
           "videoId": "5USid12glmI",
           "title": "Funniest Pets and Wildlife 🤣 | AFV: Animal Edition Full Episode | Nat Geo Kids",
           "publishedAt": "2026-12-13T13:00:36Z",
@@ -564,13 +571,6 @@
           "publishedAt": "2026-11-07T16:00:03Z",
           "durationSeconds": 368,
           "thumbnail": "https://img.youtube.com/vi/ziUQS2I_Lco/hqdefault.jpg"
-        },
-        {
-          "videoId": "F9aEoQeLkD0",
-          "title": "AD | Ready, steady, glow! 🏁 | Nat Geo Kids",
-          "publishedAt": "2026-11-06T20:00:22Z",
-          "durationSeconds": 147,
-          "thumbnail": "https://img.youtube.com/vi/F9aEoQeLkD0/hqdefault.jpg"
         }
       ]
     },
@@ -795,6 +795,13 @@
       "name": "Art for Kids Hub",
       "videos": [
         {
+          "videoId": "0ulNTBP-56U",
+          "title": "How To Draw A Puppy Stealing A Snowman's Arm",
+          "publishedAt": "2026-12-16T13:07:29Z",
+          "durationSeconds": 817,
+          "thumbnail": "https://img.youtube.com/vi/0ulNTBP-56U/hqdefault.jpg"
+        },
+        {
           "videoId": "263_-l4E4bs",
           "title": "How To Draw A Gingerbread Man Taking A Hot Chocolate Bath",
           "publishedAt": "2026-12-14T22:55:26Z",
@@ -996,13 +1003,6 @@
           "publishedAt": "2026-10-14T16:00:32Z",
           "durationSeconds": 541,
           "thumbnail": "https://img.youtube.com/vi/2trpMnBYbHo/hqdefault.jpg"
-        },
-        {
-          "videoId": "ga8wyomPt68",
-          "title": "How To Draw Frankenstein Big Mouth",
-          "publishedAt": "2026-10-13T16:00:14Z",
-          "durationSeconds": 564,
-          "thumbnail": "https://img.youtube.com/vi/ga8wyomPt68/hqdefault.jpg"
         }
       ]
     },
@@ -1659,6 +1659,13 @@
       "name": "StoryTime at Awnie's House",
       "videos": [
         {
+          "videoId": "bgs2janumrY",
+          "title": "🎄 CLARK THE SHARK LOVES CHRISTMAS! 🦈 Christmas Books for Kids Read Aloud",
+          "publishedAt": "2026-12-16T12:00:22Z",
+          "durationSeconds": 454,
+          "thumbnail": "https://img.youtube.com/vi/bgs2janumrY/hqdefault.jpg"
+        },
+        {
           "videoId": "XESibapnz0U",
           "title": "3 Favorite Christmas Stories for Kids 🎄 22 Minutes of Storytime | Kids Books Read Aloud with Awnie",
           "publishedAt": "2026-12-10T12:00:24Z",
@@ -1860,13 +1867,6 @@
           "publishedAt": "2026-05-21T11:00:49Z",
           "durationSeconds": 308,
           "thumbnail": "https://img.youtube.com/vi/boE4RNt3Law/hqdefault.jpg"
-        },
-        {
-          "videoId": "QAuX_kZ14nI",
-          "title": "THE SOUR GRAPE 🍇 Read Aloud for Kids | A Funny Story About Grudges!",
-          "publishedAt": "2026-05-14T11:00:29Z",
-          "durationSeconds": 742,
-          "thumbnail": "https://img.youtube.com/vi/QAuX_kZ14nI/hqdefault.jpg"
         }
       ]
     },
