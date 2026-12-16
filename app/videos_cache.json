@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:36:04.358Z",
+  "generatedAt": "2026-12-16T01:38:33.059Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -378,7 +378,7 @@
         },
         {
           "videoId": "VCQJk-OQQTk",
-          "title": "Super Animals Full Episode Compilation | Animal Superheroes | Nat Geo Kids",
+          "title": "Animal Avengers Assemble! | Super Animals Full Episode Compilation | Nat Geo Kids",
           "publishedAt": "2026-12-12T13:00:03Z",
           "durationSeconds": 6318,
           "thumbnail": "https://img.youtube.com/vi/VCQJk-OQQTk/hqdefault.jpg"
@@ -2739,6 +2739,13 @@
       "name": "Peekaboo Kidz",
       "videos": [
         {
+          "videoId": "DHvozO_n_b0",
+          "title": "Dangers of Eating Snow | What If You Ate Snow? ❄️ | Is It Safe To Eat Snow? | Dr. Binocs Show",
+          "publishedAt": "2026-12-15T12:30:20Z",
+          "durationSeconds": 363,
+          "thumbnail": "https://img.youtube.com/vi/DHvozO_n_b0/hqdefault.jpg"
+        },
+        {
           "videoId": "42tjLk6QN5A",
           "title": "Why Does Your Tongue Stick to a Frozen Pole? 🥶 | How to Unstick Safely? | Dr. Binocs Show",
           "publishedAt": "2026-12-11T12:30:13Z",
@@ -2940,13 +2947,6 @@
           "publishedAt": "2026-09-04T12:30:11Z",
           "durationSeconds": 349,
           "thumbnail": "https://img.youtube.com/vi/ubLe26x_2pI/hqdefault.jpg"
-        },
-        {
-          "videoId": "d5IxqpGDJQQ",
-          "title": "Deadliest Insects | What if a Flea Bites You? | How To Treat Flea Bites? | The Dr. Binocs Show",
-          "publishedAt": "2026-09-01T12:30:34Z",
-          "durationSeconds": 341,
-          "thumbnail": "https://img.youtube.com/vi/d5IxqpGDJQQ/hqdefault.jpg"
         }
       ]
     },
@@ -2954,6 +2954,13 @@
       "channelId": "UC5_mjTuvrZpDX34CZvqfQ9Q",
       "name": "Sheriff Labrador Vietnam",
       "videos": [
+        {
+          "videoId": "uXBG0v6XMxg",
+          "title": "🌳 Nhà trên cây bị cháy | Đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "publishedAt": "2026-12-15T09:00:14Z",
+          "durationSeconds": 2240,
+          "thumbnail": "https://img.youtube.com/vi/uXBG0v6XMxg/hqdefault.jpg"
+        },
         {
           "videoId": "o8xU6fESG3M",
           "title": "🍭Cây kẹo bông | Đội cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
@@ -3156,13 +3163,6 @@
           "publishedAt": "2026-09-29T09:51:38Z",
           "durationSeconds": 435,
           "thumbnail": "https://img.youtube.com/vi/GB1RGcC6jR0/hqdefault.jpg"
-        },
-        {
-          "videoId": "7tx8cMBI5Rw",
-          "title": "🦴 Công thức bị đánh cắp (Phần 2) | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
-          "publishedAt": "2026-09-26T02:15:00Z",
-          "durationSeconds": 418,
-          "thumbnail": "https://img.youtube.com/vi/7tx8cMBI5Rw/hqdefault.jpg"
         }
       ]
     }
