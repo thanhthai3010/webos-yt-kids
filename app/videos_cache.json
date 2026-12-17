@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:21:16.827Z",
+  "generatedAt": "2026-12-17T11:57:40.140Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -579,6 +579,13 @@
       "name": "Numberblocks",
       "videos": [
         {
+          "videoId": "o7woavNWOEI",
+          "title": "Christmas Counting Songs for Kids | Learn to Count Compilation | Number Cartoon | Numberblocks",
+          "publishedAt": "2026-12-17T11:00:28Z",
+          "durationSeconds": 4731,
+          "thumbnail": "https://img.youtube.com/vi/o7woavNWOEI/hqdefault.jpg"
+        },
+        {
           "videoId": "pwKf-RcIJ2o",
           "title": "Number Quests for the Christmas Treasure | Learn to Count for Kids Compilation | Numberblocks",
           "publishedAt": "2026-12-13T12:00:19Z",
@@ -780,13 +787,6 @@
           "publishedAt": "2026-10-29T11:00:09Z",
           "durationSeconds": 5106,
           "thumbnail": "https://img.youtube.com/vi/Z40NJQhjqNk/hqdefault.jpg"
-        },
-        {
-          "videoId": "4z0jCz7e_s4",
-          "title": "Spooky Cartoons for a Halloween Night | Halloween Math for Kids Compilation | Numberblocks",
-          "publishedAt": "2026-10-25T11:00:05Z",
-          "durationSeconds": 4073,
-          "thumbnail": "https://img.youtube.com/vi/4z0jCz7e_s4/hqdefault.jpg"
         }
       ]
     },
