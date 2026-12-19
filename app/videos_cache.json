@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:39:45.848Z",
+  "generatedAt": "2026-12-19T11:05:20.633Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -579,6 +579,13 @@
       "name": "Numberblocks",
       "videos": [
         {
+          "videoId": "UCNkdmv_Jbo",
+          "title": "How Many Sleeps 'til Christmas - Full Song | Learn to Count for Kids | Numberblocks",
+          "publishedAt": "2026-12-19T11:00:11Z",
+          "durationSeconds": 4151,
+          "thumbnail": "https://img.youtube.com/vi/UCNkdmv_Jbo/hqdefault.jpg"
+        },
+        {
           "videoId": "yDoCg_creF8",
           "title": "The Snowy Adventures of Numberblock 4  | Learn to Count for Kids | Number Cartoon | Numberblocks",
           "publishedAt": "2026-12-18T11:00:09Z",
@@ -780,13 +787,6 @@
           "publishedAt": "2026-10-31T12:00:28Z",
           "durationSeconds": 5382,
           "thumbnail": "https://img.youtube.com/vi/kRMZhfGCnlo/hqdefault.jpg"
-        },
-        {
-          "videoId": "wZFiRar-_sg",
-          "title": "The Great Halloween Circus | Halloween Math for Kids Compilation | Numberblocks",
-          "publishedAt": "2026-10-30T12:00:36Z",
-          "durationSeconds": 3767,
-          "thumbnail": "https://img.youtube.com/vi/wZFiRar-_sg/hqdefault.jpg"
         }
       ]
     },
@@ -2091,6 +2091,13 @@
       "name": "Alphablocks",
       "videos": [
         {
+          "videoId": "soTY7CZvk7I",
+          "title": "We're Making Christmas Magical ft Fifty Fifty & the Blocks | Learn to Read for Kids | Alphablocks",
+          "publishedAt": "2026-12-18T12:00:14Z",
+          "durationSeconds": 767,
+          "thumbnail": "https://img.youtube.com/vi/soTY7CZvk7I/hqdefault.jpg"
+        },
+        {
           "videoId": "8VViwwmkpAE",
           "title": "Christmas Spelling Songs to Help You Read | Learn to Read & Spell for Kids Compilation | Alphablocks",
           "publishedAt": "2026-12-13T11:00:17Z",
@@ -2292,13 +2299,6 @@
           "publishedAt": "2026-10-10T11:00:02Z",
           "durationSeconds": 4245,
           "thumbnail": "https://img.youtube.com/vi/7owPTDsB0Jw/hqdefault.jpg"
-        },
-        {
-          "videoId": "nuD1XSIDcO4",
-          "title": "Alphablock M and the Mole | Learn to Read and Spell for Kids Compilation | Alphablocks",
-          "publishedAt": "2026-10-09T11:00:40Z",
-          "durationSeconds": 3825,
-          "thumbnail": "https://img.youtube.com/vi/nuD1XSIDcO4/hqdefault.jpg"
         }
       ]
     },
@@ -2739,6 +2739,13 @@
       "name": "Peekaboo Kidz",
       "videos": [
         {
+          "videoId": "Z5-vrnjPjaw",
+          "title": "How to Survive Hypothermia? | What Happens When Your Body Gets Too Cold? | Dr. Binocs Show",
+          "publishedAt": "2026-12-18T12:30:26Z",
+          "durationSeconds": 395,
+          "thumbnail": "https://img.youtube.com/vi/Z5-vrnjPjaw/hqdefault.jpg"
+        },
+        {
           "videoId": "DHvozO_n_b0",
           "title": "Dangers of Eating Snow | What If You Ate Snow? ❄️ | Is It Safe To Eat Snow? | Dr. Binocs Show",
           "publishedAt": "2026-12-15T12:30:20Z",
@@ -2940,13 +2947,6 @@
           "publishedAt": "2026-09-08T12:30:08Z",
           "durationSeconds": 382,
           "thumbnail": "https://img.youtube.com/vi/7DbdhJOF-dk/hqdefault.jpg"
-        },
-        {
-          "videoId": "ubLe26x_2pI",
-          "title": "Why Do Leaves Change Colors in Fall? 🍂 The Science Behind Autumn | Fall Season | Dr. Binocs Show",
-          "publishedAt": "2026-09-04T12:30:11Z",
-          "durationSeconds": 349,
-          "thumbnail": "https://img.youtube.com/vi/ubLe26x_2pI/hqdefault.jpg"
         }
       ]
     },
@@ -2954,6 +2954,13 @@
       "channelId": "UC5_mjTuvrZpDX34CZvqfQ9Q",
       "name": "Sheriff Labrador Vietnam",
       "videos": [
+        {
+          "videoId": "__Nrj4uxEz4",
+          "title": "Cây to bị ốm | Đội cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "publishedAt": "2026-12-19T02:00:15Z",
+          "durationSeconds": 839,
+          "thumbnail": "https://img.youtube.com/vi/__Nrj4uxEz4/hqdefault.jpg"
+        },
         {
           "videoId": "M6nLYdAeaB8",
           "title": "🏚️ Những nhà thám hiểm ban đêm | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
@@ -3156,13 +3163,6 @@
           "publishedAt": "2026-10-06T10:46:22Z",
           "durationSeconds": 402,
           "thumbnail": "https://img.youtube.com/vi/bBHouM1lwLo/hqdefault.jpg"
-        },
-        {
-          "videoId": "Tp3xzctnft8",
-          "title": "🛸 Bí ẩn UFO | Đội cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
-          "publishedAt": "2026-10-05T09:00:24Z",
-          "durationSeconds": 422,
-          "thumbnail": "https://img.youtube.com/vi/Tp3xzctnft8/hqdefault.jpg"
         }
       ]
     }
