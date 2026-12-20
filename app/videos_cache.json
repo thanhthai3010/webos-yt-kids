@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:05:20.633Z",
+  "generatedAt": "2026-12-20T11:15:21.008Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -363,6 +363,27 @@
       "name": "Nat Geo Kids",
       "videos": [
         {
+          "videoId": "YZMXaBbRCUU",
+          "title": "AD | Fizzing, Foaming Fun with the Nat Geo Amazing Reactions Chemistry Set! 🧪 | Nat Geo Kids",
+          "publishedAt": "2026-12-19T20:00:28Z",
+          "durationSeconds": 164,
+          "thumbnail": "https://img.youtube.com/vi/YZMXaBbRCUU/hqdefault.jpg"
+        },
+        {
+          "videoId": "-ONdXFdzz18",
+          "title": "Which Wild Cat LOVES Water? 💦 🐆 Animal Facts for Kids I Nat Geo Kids",
+          "publishedAt": "2026-12-19T15:00:07Z",
+          "durationSeconds": 219,
+          "thumbnail": "https://img.youtube.com/vi/-ONdXFdzz18/hqdefault.jpg"
+        },
+        {
+          "videoId": "eoJivENnzCk",
+          "title": "Animals Living in Enchanted Winter Wonderlands ❄️ | Full Episode Compilation | Nat Geo Kids",
+          "publishedAt": "2026-12-19T13:00:24Z",
+          "durationSeconds": 7798,
+          "thumbnail": "https://img.youtube.com/vi/eoJivENnzCk/hqdefault.jpg"
+        },
+        {
           "videoId": "CAh9fn423hI",
           "title": "Amazing Animal Adventures Around the World! | Jack Hanna's Passport Full Episode | Nat Geo Kids",
           "publishedAt": "2026-12-16T13:00:11Z",
@@ -550,27 +571,6 @@
           "publishedAt": "2026-11-12T13:00:38Z",
           "durationSeconds": 1470,
           "thumbnail": "https://img.youtube.com/vi/RtY1z8-qGYE/hqdefault.jpg"
-        },
-        {
-          "videoId": "EN8EOvgAvyM",
-          "title": "Searching for Gold and Ghosts | Lost Cities with Albert Lin Compilation | Nat Geo Kids",
-          "publishedAt": "2026-11-09T13:00:16Z",
-          "durationSeconds": 5110,
-          "thumbnail": "https://img.youtube.com/vi/EN8EOvgAvyM/hqdefault.jpg"
-        },
-        {
-          "videoId": "nKni5xQ0DFw",
-          "title": "Baby Animals Down Under Full Episode | Koalas, Bats, and More Forest Babies! | Nat Geo Kids",
-          "publishedAt": "2026-11-08T13:00:22Z",
-          "durationSeconds": 2653,
-          "thumbnail": "https://img.youtube.com/vi/nKni5xQ0DFw/hqdefault.jpg"
-        },
-        {
-          "videoId": "ziUQS2I_Lco",
-          "title": "Baby Penguins: Fluffy Chicks to Deep-Sea Divers! 🐧 Animal Card Quest | Nat Geo Kids",
-          "publishedAt": "2026-11-07T16:00:03Z",
-          "durationSeconds": 368,
-          "thumbnail": "https://img.youtube.com/vi/ziUQS2I_Lco/hqdefault.jpg"
         }
       ]
     },
@@ -578,6 +578,13 @@
       "channelId": "UCPlwvN0w4qFSP1FllALB92w",
       "name": "Numberblocks",
       "videos": [
+        {
+          "videoId": "wjJv_mWhGAk",
+          "title": "The Twelve Days of Christmas Numberblocks Special | Learn to Count | Number Cartoon | Numberblocks",
+          "publishedAt": "2026-12-20T11:00:28Z",
+          "durationSeconds": 4324,
+          "thumbnail": "https://img.youtube.com/vi/wjJv_mWhGAk/hqdefault.jpg"
+        },
         {
           "videoId": "UCNkdmv_Jbo",
           "title": "How Many Sleeps 'til Christmas - Full Song | Learn to Count for Kids | Numberblocks",
@@ -780,13 +787,6 @@
           "publishedAt": "2026-11-01T11:00:14Z",
           "durationSeconds": 3491,
           "thumbnail": "https://img.youtube.com/vi/f5N4dpyzXfk/hqdefault.jpg"
-        },
-        {
-          "videoId": "kRMZhfGCnlo",
-          "title": "The Octonaughty Halloween Takeover! | Halloween Math for Kids Compilation | Numberblocks",
-          "publishedAt": "2026-10-31T12:00:28Z",
-          "durationSeconds": 5382,
-          "thumbnail": "https://img.youtube.com/vi/kRMZhfGCnlo/hqdefault.jpg"
         }
       ]
     },
@@ -2091,6 +2091,13 @@
       "name": "Alphablocks",
       "videos": [
         {
+          "videoId": "MDMvg2vGI8U",
+          "title": "Holiday Homework Help - Level 2 Orange | Learn to Read and Spell for Kids Compilation | Alphablocks",
+          "publishedAt": "2026-12-19T12:00:14Z",
+          "durationSeconds": 4065,
+          "thumbnail": "https://img.youtube.com/vi/MDMvg2vGI8U/hqdefault.jpg"
+        },
+        {
           "videoId": "soTY7CZvk7I",
           "title": "We're Making Christmas Magical ft Fifty Fifty & the Blocks | Learn to Read for Kids | Alphablocks",
           "publishedAt": "2026-12-18T12:00:14Z",
@@ -2292,13 +2299,6 @@
           "publishedAt": "2026-10-11T11:00:03Z",
           "durationSeconds": 1609,
           "thumbnail": "https://img.youtube.com/vi/eTAAS0eQ-1s/hqdefault.jpg"
-        },
-        {
-          "videoId": "7owPTDsB0Jw",
-          "title": "Spelling Made Easy - Songs for Kids | Learn to Read and Spell for Kids Compilation | Alphablocks",
-          "publishedAt": "2026-10-10T11:00:02Z",
-          "durationSeconds": 4245,
-          "thumbnail": "https://img.youtube.com/vi/7owPTDsB0Jw/hqdefault.jpg"
         }
       ]
     },
@@ -2955,6 +2955,13 @@
       "name": "Sheriff Labrador Vietnam",
       "videos": [
         {
+          "videoId": "_ZqUyVKq_e0",
+          "title": "Làm bạn nhé! | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "publishedAt": "2026-12-20T02:00:36Z",
+          "durationSeconds": 712,
+          "thumbnail": "https://img.youtube.com/vi/_ZqUyVKq_e0/hqdefault.jpg"
+        },
+        {
           "videoId": "__Nrj4uxEz4",
           "title": "Cây to bị ốm | Đội cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
           "publishedAt": "2026-12-19T02:00:15Z",
@@ -3156,13 +3163,6 @@
           "publishedAt": "2026-10-07T09:00:20Z",
           "durationSeconds": 2532,
           "thumbnail": "https://img.youtube.com/vi/Tc0P5PuzIsQ/hqdefault.jpg"
-        },
-        {
-          "videoId": "bBHouM1lwLo",
-          "title": "🥖 Bảo tàng nghệ thuật làm bánh | Đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
-          "publishedAt": "2026-10-06T10:46:22Z",
-          "durationSeconds": 402,
-          "thumbnail": "https://img.youtube.com/vi/bBHouM1lwLo/hqdefault.jpg"
         }
       ]
     }
