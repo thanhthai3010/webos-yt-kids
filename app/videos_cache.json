@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:15:21.008Z",
+  "generatedAt": "2026-12-21T13:37:28.582Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -363,6 +363,13 @@
       "name": "Nat Geo Kids",
       "videos": [
         {
+          "videoId": "Q64UAFCS3Jg",
+          "title": "The Secret Behind Airplane Meals | Made in a Day Full Episode | Airplane Meals",
+          "publishedAt": "2026-12-20T13:00:21Z",
+          "durationSeconds": 1264,
+          "thumbnail": "https://img.youtube.com/vi/Q64UAFCS3Jg/hqdefault.jpg"
+        },
+        {
           "videoId": "YZMXaBbRCUU",
           "title": "AD | Fizzing, Foaming Fun with the Nat Geo Amazing Reactions Chemistry Set! 🧪 | Nat Geo Kids",
           "publishedAt": "2026-12-19T20:00:28Z",
@@ -564,13 +571,6 @@
           "publishedAt": "2026-11-13T13:00:19Z",
           "durationSeconds": 1182,
           "thumbnail": "https://img.youtube.com/vi/EQpTtkRBInA/hqdefault.jpg"
-        },
-        {
-          "videoId": "RtY1z8-qGYE",
-          "title": "Silly Animal Names for Monkeys, Bears, and More 🐵🐻 | You're Called What?! | Nat Geo Kids",
-          "publishedAt": "2026-11-12T13:00:38Z",
-          "durationSeconds": 1470,
-          "thumbnail": "https://img.youtube.com/vi/RtY1z8-qGYE/hqdefault.jpg"
         }
       ]
     },
@@ -795,6 +795,13 @@
       "name": "Art for Kids Hub",
       "videos": [
         {
+          "videoId": "Nb1Id0Piu0w",
+          "title": "How To Draw A Christmas Tree Running Away From A Kitten",
+          "publishedAt": "2026-12-20T16:00:10Z",
+          "durationSeconds": 813,
+          "thumbnail": "https://img.youtube.com/vi/Nb1Id0Piu0w/hqdefault.jpg"
+        },
+        {
           "videoId": "HyusEfLCbyc",
           "title": "How To Draw A Baby Reindeer Learning To Fly",
           "publishedAt": "2026-12-18T00:39:03Z",
@@ -996,13 +1003,6 @@
           "publishedAt": "2026-10-16T16:00:12Z",
           "durationSeconds": 624,
           "thumbnail": "https://img.youtube.com/vi/l4JNjGkQnuM/hqdefault.jpg"
-        },
-        {
-          "videoId": "j8kA0Lav4io",
-          "title": "How To Draw A Halloween Claw Machine",
-          "publishedAt": "2026-10-15T16:00:18Z",
-          "durationSeconds": 447,
-          "thumbnail": "https://img.youtube.com/vi/j8kA0Lav4io/hqdefault.jpg"
         }
       ]
     },
@@ -2091,6 +2091,13 @@
       "name": "Alphablocks",
       "videos": [
         {
+          "videoId": "kvqjjfS7D1c",
+          "title": "The Quest of Stan the Elf | Learn to Read and Spell for Kids Compilation | Alphablocks",
+          "publishedAt": "2026-12-20T12:00:30Z",
+          "durationSeconds": 1845,
+          "thumbnail": "https://img.youtube.com/vi/kvqjjfS7D1c/hqdefault.jpg"
+        },
+        {
           "videoId": "MDMvg2vGI8U",
           "title": "Holiday Homework Help - Level 2 Orange | Learn to Read and Spell for Kids Compilation | Alphablocks",
           "publishedAt": "2026-12-19T12:00:14Z",
@@ -2292,13 +2299,6 @@
           "publishedAt": "2026-10-16T11:00:14Z",
           "durationSeconds": 882,
           "thumbnail": "https://img.youtube.com/vi/sH9sST6r32I/hqdefault.jpg"
-        },
-        {
-          "videoId": "eTAAS0eQ-1s",
-          "title": "Let's Learn Halloween CVC Words | Halloween Cartoons | Learn to Read & Spell for Kids | Alphablocks",
-          "publishedAt": "2026-10-11T11:00:03Z",
-          "durationSeconds": 1609,
-          "thumbnail": "https://img.youtube.com/vi/eTAAS0eQ-1s/hqdefault.jpg"
         }
       ]
     },
@@ -2956,7 +2956,7 @@
       "videos": [
         {
           "videoId": "_ZqUyVKq_e0",
-          "title": "Làm bạn nhé! | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "title": "🏚️ Những nhà thám hiểm ban đêm | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
           "publishedAt": "2026-12-20T02:00:36Z",
           "durationSeconds": 712,
           "thumbnail": "https://img.youtube.com/vi/_ZqUyVKq_e0/hqdefault.jpg"
@@ -2970,7 +2970,7 @@
         },
         {
           "videoId": "M6nLYdAeaB8",
-          "title": "🏚️ Những nhà thám hiểm ban đêm | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "title": "Làm bạn nhé! | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
           "publishedAt": "2026-12-18T09:00:37Z",
           "durationSeconds": 734,
           "thumbnail": "https://img.youtube.com/vi/M6nLYdAeaB8/hqdefault.jpg"
