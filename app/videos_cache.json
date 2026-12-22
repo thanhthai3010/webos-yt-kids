@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:37:28.582Z",
+  "generatedAt": "2026-12-22T13:00:19.141Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -795,6 +795,13 @@
       "name": "Art for Kids Hub",
       "videos": [
         {
+          "videoId": "iiwuPXKrZ5k",
+          "title": "How To Draw A Baby Polar Bear Hugging A Christmas Present",
+          "publishedAt": "2026-12-21T16:00:24Z",
+          "durationSeconds": 796,
+          "thumbnail": "https://img.youtube.com/vi/iiwuPXKrZ5k/hqdefault.jpg"
+        },
+        {
           "videoId": "Nb1Id0Piu0w",
           "title": "How To Draw A Christmas Tree Running Away From A Kitten",
           "publishedAt": "2026-12-20T16:00:10Z",
@@ -996,13 +1003,6 @@
           "publishedAt": "2026-10-19T16:56:31Z",
           "durationSeconds": 488,
           "thumbnail": "https://img.youtube.com/vi/zvAW8WE0VD4/hqdefault.jpg"
-        },
-        {
-          "videoId": "l4JNjGkQnuM",
-          "title": "How To Draw A Vampire Pizza",
-          "publishedAt": "2026-10-16T16:00:12Z",
-          "durationSeconds": 624,
-          "thumbnail": "https://img.youtube.com/vi/l4JNjGkQnuM/hqdefault.jpg"
         }
       ]
     },
@@ -2739,6 +2739,13 @@
       "name": "Peekaboo Kidz",
       "videos": [
         {
+          "videoId": "FjSjCj4bIhk",
+          "title": "Can We Sleep for 3 Months without Doing Anything? | What if Humans Could Hibernate? | Dr Binocs Show",
+          "publishedAt": "2026-12-22T12:30:09Z",
+          "durationSeconds": 404,
+          "thumbnail": "https://img.youtube.com/vi/FjSjCj4bIhk/hqdefault.jpg"
+        },
+        {
           "videoId": "Z5-vrnjPjaw",
           "title": "How to Survive Hypothermia? | What Happens When Your Body Gets Too Cold? | Dr. Binocs Show",
           "publishedAt": "2026-12-18T12:30:26Z",
@@ -2940,13 +2947,6 @@
           "publishedAt": "2026-09-11T12:40:52Z",
           "durationSeconds": 408,
           "thumbnail": "https://img.youtube.com/vi/225aWflNUz8/hqdefault.jpg"
-        },
-        {
-          "videoId": "7DbdhJOF-dk",
-          "title": "Eating Too Much Chocolate? 🍫 What Happens When You Eat Too Much Chocolate? | The Dr. Binocs Show",
-          "publishedAt": "2026-09-08T12:30:08Z",
-          "durationSeconds": 382,
-          "thumbnail": "https://img.youtube.com/vi/7DbdhJOF-dk/hqdefault.jpg"
         }
       ]
     },
