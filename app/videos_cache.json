@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:45:15.230Z",
+  "generatedAt": "2026-12-24T12:51:16.564Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -579,6 +579,13 @@
       "name": "Numberblocks",
       "videos": [
         {
+          "videoId": "sxX8uOr8190",
+          "title": "We're Making Christmas Magical - Full Song | Learn to Count for Kids Compilation | Numberblocks",
+          "publishedAt": "2026-12-24T12:00:20Z",
+          "durationSeconds": 5134,
+          "thumbnail": "https://img.youtube.com/vi/sxX8uOr8190/hqdefault.jpg"
+        },
+        {
           "videoId": "wjJv_mWhGAk",
           "title": "The Twelve Days of Christmas Numberblocks Special | Learn to Count | Number Cartoon | Numberblocks",
           "publishedAt": "2026-12-20T11:00:28Z",
@@ -780,13 +787,6 @@
           "publishedAt": "2026-11-05T12:00:34Z",
           "durationSeconds": 3970,
           "thumbnail": "https://img.youtube.com/vi/gD70VpIrEIk/hqdefault.jpg"
-        },
-        {
-          "videoId": "f5N4dpyzXfk",
-          "title": "Cold Weather Counting for Kids | Learn to Count for Kids Compilation | Number Cartoon | Numberblocks",
-          "publishedAt": "2026-11-01T11:00:14Z",
-          "durationSeconds": 3491,
-          "thumbnail": "https://img.youtube.com/vi/f5N4dpyzXfk/hqdefault.jpg"
         }
       ]
     },
@@ -2955,6 +2955,13 @@
       "name": "Sheriff Labrador Vietnam",
       "videos": [
         {
+          "videoId": "HlBDJhvGSsc",
+          "title": "👍 An toàn là trên hết | Cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "publishedAt": "2026-12-24T09:00:31Z",
+          "durationSeconds": 784,
+          "thumbnail": "https://img.youtube.com/vi/HlBDJhvGSsc/hqdefault.jpg"
+        },
+        {
           "videoId": "3QD1eSolV0g",
           "title": "🧚 Yêu tinh ở trên cây | Cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
           "publishedAt": "2026-12-22T13:00:49Z",
@@ -3156,13 +3163,6 @@
           "publishedAt": "2026-10-14T09:00:12Z",
           "durationSeconds": 867,
           "thumbnail": "https://img.youtube.com/vi/yPlN-RL_URc/hqdefault.jpg"
-        },
-        {
-          "videoId": "KkB8x9OU8gE",
-          "title": "🦀Bảo vệ bãi biển | Kỳ nghỉ thật vui | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
-          "publishedAt": "2026-10-13T10:36:01Z",
-          "durationSeconds": 2497,
-          "thumbnail": "https://img.youtube.com/vi/KkB8x9OU8gE/hqdefault.jpg"
         }
       ]
     }
