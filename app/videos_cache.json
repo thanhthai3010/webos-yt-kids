@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:51:16.564Z",
+  "generatedAt": "2026-12-25T12:42:04.746Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -363,6 +363,13 @@
       "name": "Nat Geo Kids",
       "videos": [
         {
+          "videoId": "9y8LqWBkNBI",
+          "title": "Flint the Dog Finds a New Home 🐶 | Roman to the Rescue | Nat Geo Kids",
+          "publishedAt": "2026-12-24T13:00:01Z",
+          "durationSeconds": 1382,
+          "thumbnail": "https://img.youtube.com/vi/9y8LqWBkNBI/hqdefault.jpg"
+        },
+        {
           "videoId": "42O2Kr_FUaM",
           "title": "Kids React to the Cutest Winter Animals! | Nat Geo Kids",
           "publishedAt": "2026-12-22T14:00:39Z",
@@ -564,13 +571,6 @@
           "publishedAt": "2026-11-14T17:30:30Z",
           "durationSeconds": 392,
           "thumbnail": "https://img.youtube.com/vi/AH7KGVjXOkE/hqdefault.jpg"
-        },
-        {
-          "videoId": "OUfzp6awrEc",
-          "title": "AD | Stuck in a tar pit? | Nat Geo Kids",
-          "publishedAt": "2026-11-13T20:00:06Z",
-          "durationSeconds": 99,
-          "thumbnail": "https://img.youtube.com/vi/OUfzp6awrEc/hqdefault.jpg"
         }
       ]
     },
@@ -578,6 +578,13 @@
       "channelId": "UCPlwvN0w4qFSP1FllALB92w",
       "name": "Numberblocks",
       "videos": [
+        {
+          "videoId": "wt8Oav74Hpk",
+          "title": "Merry Christmas From the Numberblocks! | Learn to Count for Kids Compilation | Numberblocks",
+          "publishedAt": "2026-12-25T12:00:10Z",
+          "durationSeconds": 4815,
+          "thumbnail": "https://img.youtube.com/vi/wt8Oav74Hpk/hqdefault.jpg"
+        },
         {
           "videoId": "sxX8uOr8190",
           "title": "We're Making Christmas Magical - Full Song | Learn to Count for Kids Compilation | Numberblocks",
@@ -780,13 +787,6 @@
           "publishedAt": "2026-11-06T12:00:05Z",
           "durationSeconds": 4835,
           "thumbnail": "https://img.youtube.com/vi/L58JFJ_r0O8/hqdefault.jpg"
-        },
-        {
-          "videoId": "gD70VpIrEIk",
-          "title": "Fireworks Maths and More! | Learn to Count for Kids Compilation | Number Cartoon | Numberblocks",
-          "publishedAt": "2026-11-05T12:00:34Z",
-          "durationSeconds": 3970,
-          "thumbnail": "https://img.youtube.com/vi/gD70VpIrEIk/hqdefault.jpg"
         }
       ]
     },
@@ -2091,6 +2091,13 @@
       "name": "Alphablocks",
       "videos": [
         {
+          "videoId": "3EcH0Qw7GE4",
+          "title": "A Very Alphablocks Christmas - Special full Episode | Learn to Read and Spell for Kids | Alphablocks",
+          "publishedAt": "2026-12-25T12:00:30Z",
+          "durationSeconds": 1604,
+          "thumbnail": "https://img.youtube.com/vi/3EcH0Qw7GE4/hqdefault.jpg"
+        },
+        {
           "videoId": "kvqjjfS7D1c",
           "title": "The Quest of Stan the Elf | Learn to Read and Spell for Kids Compilation | Alphablocks",
           "publishedAt": "2026-12-20T12:00:30Z",
@@ -2292,13 +2299,6 @@
           "publishedAt": "2026-10-17T11:00:21Z",
           "durationSeconds": 5565,
           "thumbnail": "https://img.youtube.com/vi/fQjDqxPtJKc/hqdefault.jpg"
-        },
-        {
-          "videoId": "sH9sST6r32I",
-          "title": "100 Spellings for Kids to Learn | Learn to Read and Spell for Kids Compilation | Alphablocks",
-          "publishedAt": "2026-10-16T11:00:14Z",
-          "durationSeconds": 882,
-          "thumbnail": "https://img.youtube.com/vi/sH9sST6r32I/hqdefault.jpg"
         }
       ]
     },
@@ -2739,6 +2739,13 @@
       "name": "Peekaboo Kidz",
       "videos": [
         {
+          "videoId": "MJt-vS10wso",
+          "title": "The Origin Story of the Snowman! ⛄ | Who Created first Snowman? | Snowmen History | Dr. Binocs Show",
+          "publishedAt": "2026-12-25T12:30:38Z",
+          "durationSeconds": 382,
+          "thumbnail": "https://img.youtube.com/vi/MJt-vS10wso/hqdefault.jpg"
+        },
+        {
           "videoId": "FjSjCj4bIhk",
           "title": "Can We Sleep for 3 Months without Doing Anything? | What if Humans Could Hibernate? | Dr Binocs Show",
           "publishedAt": "2026-12-22T12:30:09Z",
@@ -2940,13 +2947,6 @@
           "publishedAt": "2026-09-15T12:49:30Z",
           "durationSeconds": 365,
           "thumbnail": "https://img.youtube.com/vi/hNzQXn4ujm0/hqdefault.jpg"
-        },
-        {
-          "videoId": "225aWflNUz8",
-          "title": "Deadliest Viruses | What Causes Swine Flu? | How Does Swine Flu Spread? | Learn with Dr. Binocs",
-          "publishedAt": "2026-09-11T12:40:52Z",
-          "durationSeconds": 408,
-          "thumbnail": "https://img.youtube.com/vi/225aWflNUz8/hqdefault.jpg"
         }
       ]
     },
