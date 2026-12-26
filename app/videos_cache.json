@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:42:04.746Z",
+  "generatedAt": "2026-12-26T11:59:00.537Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -363,6 +363,13 @@
       "name": "Nat Geo Kids",
       "videos": [
         {
+          "videoId": "9EmA5J0VPW8",
+          "title": "The Trojan War Started with... an Apple? | Greeking Out Podcast | S6 E1 FULL EP | Nat Geo Kids",
+          "publishedAt": "2026-12-25T13:00:14Z",
+          "durationSeconds": 1178,
+          "thumbnail": "https://img.youtube.com/vi/9EmA5J0VPW8/hqdefault.jpg"
+        },
+        {
           "videoId": "9y8LqWBkNBI",
           "title": "Flint the Dog Finds a New Home 🐶 | Roman to the Rescue | Nat Geo Kids",
           "publishedAt": "2026-12-24T13:00:01Z",
@@ -564,13 +571,6 @@
           "publishedAt": "2026-11-15T13:00:22Z",
           "durationSeconds": 2648,
           "thumbnail": "https://img.youtube.com/vi/2E6-G7PegV8/hqdefault.jpg"
-        },
-        {
-          "videoId": "AH7KGVjXOkE",
-          "title": "The Floor REALLY IS Lava! 🌋 Fun Volcano Facts | Nat Geo Kids",
-          "publishedAt": "2026-11-14T17:30:30Z",
-          "durationSeconds": 392,
-          "thumbnail": "https://img.youtube.com/vi/AH7KGVjXOkE/hqdefault.jpg"
         }
       ]
     },
@@ -2091,6 +2091,13 @@
       "name": "Alphablocks",
       "videos": [
         {
+          "videoId": "__mtBZLqeQ0",
+          "title": "Alphablock M's Boxing Day Delights | Learn to Read and Spell for Kids Compilation | Alphablocks",
+          "publishedAt": "2026-12-26T11:00:16Z",
+          "durationSeconds": 3854,
+          "thumbnail": "https://img.youtube.com/vi/__mtBZLqeQ0/hqdefault.jpg"
+        },
+        {
           "videoId": "3EcH0Qw7GE4",
           "title": "A Very Alphablocks Christmas - Special full Episode | Learn to Read and Spell for Kids | Alphablocks",
           "publishedAt": "2026-12-25T12:00:30Z",
@@ -2292,13 +2299,6 @@
           "publishedAt": "2026-10-18T11:00:04Z",
           "durationSeconds": 735,
           "thumbnail": "https://img.youtube.com/vi/ss3_AQ8ADwA/hqdefault.jpg"
-        },
-        {
-          "videoId": "fQjDqxPtJKc",
-          "title": "Alphablocks - Watch Whilst You Eat | Readin and Writing for Kids | ABC | Alphablocks",
-          "publishedAt": "2026-10-17T11:00:21Z",
-          "durationSeconds": 5565,
-          "thumbnail": "https://img.youtube.com/vi/fQjDqxPtJKc/hqdefault.jpg"
         }
       ]
     },
@@ -2955,6 +2955,13 @@
       "name": "Sheriff Labrador Vietnam",
       "videos": [
         {
+          "videoId": "AzHOO-vil0I",
+          "title": "🏐 Bí ẩn quả bóng bùn | Đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
+          "publishedAt": "2026-12-26T01:30:14Z",
+          "durationSeconds": 641,
+          "thumbnail": "https://img.youtube.com/vi/AzHOO-vil0I/hqdefault.jpg"
+        },
+        {
           "videoId": "HlBDJhvGSsc",
           "title": "👍 An toàn là trên hết | Cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
           "publishedAt": "2026-12-24T09:00:31Z",
@@ -3156,13 +3163,6 @@
           "publishedAt": "2026-10-17T02:00:16Z",
           "durationSeconds": 846,
           "thumbnail": "https://img.youtube.com/vi/nJZPKSs_dl0/hqdefault.jpg"
-        },
-        {
-          "videoId": "yPlN-RL_URc",
-          "title": "Đi tìm ông dê | Đội cảnh sát đi tuần | Hoạt hình thiếu nhi 👮 Cảnh sát trưởng Labrador Vietnam 🚔",
-          "publishedAt": "2026-10-14T09:00:12Z",
-          "durationSeconds": 867,
-          "thumbnail": "https://img.youtube.com/vi/yPlN-RL_URc/hqdefault.jpg"
         }
       ]
     }
