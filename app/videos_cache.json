@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:59:00.537Z",
+  "generatedAt": "2026-12-27T12:11:14.746Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -363,6 +363,20 @@
       "name": "Nat Geo Kids",
       "videos": [
         {
+          "videoId": "Kj-9AAgyX6E",
+          "title": "Wildest Animal Superpowers! | Compilation | Nat Geo Kids",
+          "publishedAt": "2026-12-26T15:00:10Z",
+          "durationSeconds": 563,
+          "thumbnail": "https://img.youtube.com/vi/Kj-9AAgyX6E/hqdefault.jpg"
+        },
+        {
+          "videoId": "-BjDzzXXeao",
+          "title": "Weird But True Full Episode Compilation | Wonders of Weird | Nat Geo Kids",
+          "publishedAt": "2026-12-26T13:00:06Z",
+          "durationSeconds": 7939,
+          "thumbnail": "https://img.youtube.com/vi/-BjDzzXXeao/hqdefault.jpg"
+        },
+        {
           "videoId": "9EmA5J0VPW8",
           "title": "The Trojan War Started with... an Apple? | Greeking Out Podcast | S6 E1 FULL EP | Nat Geo Kids",
           "publishedAt": "2026-12-25T13:00:14Z",
@@ -557,20 +571,6 @@
           "publishedAt": "2026-11-19T13:00:35Z",
           "durationSeconds": 2656,
           "thumbnail": "https://img.youtube.com/vi/P3eT2eluwHI/hqdefault.jpg"
-        },
-        {
-          "videoId": "X5AvTuQ0jYI",
-          "title": "Kids React to Wolves Up Close | Nat Geo Kids",
-          "publishedAt": "2026-11-18T20:00:07Z",
-          "durationSeconds": 80,
-          "thumbnail": "https://img.youtube.com/vi/X5AvTuQ0jYI/hqdefault.jpg"
-        },
-        {
-          "videoId": "2E6-G7PegV8",
-          "title": "Cassini: The Spacecraft That Flew Into Saturn 🪐 | Mission to Saturn Full Special | Nat Geo Kids",
-          "publishedAt": "2026-11-15T13:00:22Z",
-          "durationSeconds": 2648,
-          "thumbnail": "https://img.youtube.com/vi/2E6-G7PegV8/hqdefault.jpg"
         }
       ]
     },
@@ -578,6 +578,20 @@
       "channelId": "UCPlwvN0w4qFSP1FllALB92w",
       "name": "Numberblocks",
       "videos": [
+        {
+          "videoId": "pVE8Ys7XzB8",
+          "title": "Relaxing Counting Stories for Kids | Learn to Count for Kids | Number Cartoon | Numberblocks",
+          "publishedAt": "2026-12-27T11:00:00Z",
+          "durationSeconds": 5002,
+          "thumbnail": "https://img.youtube.com/vi/pVE8Ys7XzB8/hqdefault.jpg"
+        },
+        {
+          "videoId": "nQuzUw_GHM0",
+          "title": "Tall Tales to Watch Whilst You Eat | Learn to Count for Kids | Number Cartoon | Numberblocks",
+          "publishedAt": "2026-12-26T12:00:30Z",
+          "durationSeconds": 3757,
+          "thumbnail": "https://img.youtube.com/vi/nQuzUw_GHM0/hqdefault.jpg"
+        },
         {
           "videoId": "wt8Oav74Hpk",
           "title": "Merry Christmas From the Numberblocks! | Learn to Count for Kids Compilation | Numberblocks",
@@ -773,20 +787,6 @@
           "publishedAt": "2026-11-07T11:00:31Z",
           "durationSeconds": 4536,
           "thumbnail": "https://img.youtube.com/vi/J_gp1OWzelY/hqdefault.jpg"
-        },
-        {
-          "videoId": "JMbRCt8MAgQ",
-          "title": "What Makes A Shape, A Shape? | 2D Shapes Song for Kids | Fun Learning | Numberblocks",
-          "publishedAt": "2026-11-07T07:00:11Z",
-          "durationSeconds": 187,
-          "thumbnail": "https://img.youtube.com/vi/JMbRCt8MAgQ/hqdefault.jpg"
-        },
-        {
-          "videoId": "L58JFJ_r0O8",
-          "title": "Patterns to Learn this Autumn | Learn to Count for Kids Compilation | Number Cartoon | Numberblocks",
-          "publishedAt": "2026-11-06T12:00:05Z",
-          "durationSeconds": 4835,
-          "thumbnail": "https://img.youtube.com/vi/L58JFJ_r0O8/hqdefault.jpg"
         }
       ]
     },
@@ -2091,6 +2091,13 @@
       "name": "Alphablocks",
       "videos": [
         {
+          "videoId": "mSbQYd3jJ24",
+          "title": "Sleepy Stories for Sleepy Kids | Learn to Read and Spell for Kids Compilation | Alphablocks",
+          "publishedAt": "2026-12-27T11:00:21Z",
+          "durationSeconds": 1641,
+          "thumbnail": "https://img.youtube.com/vi/mSbQYd3jJ24/hqdefault.jpg"
+        },
+        {
           "videoId": "__mtBZLqeQ0",
           "title": "Alphablock M's Boxing Day Delights | Learn to Read and Spell for Kids Compilation | Alphablocks",
           "publishedAt": "2026-12-26T11:00:16Z",
@@ -2292,13 +2299,6 @@
           "publishedAt": "2026-10-23T11:00:13Z",
           "durationSeconds": 3855,
           "thumbnail": "https://img.youtube.com/vi/BkA8JKZf9qI/hqdefault.jpg"
-        },
-        {
-          "videoId": "ss3_AQ8ADwA",
-          "title": "The Halloween Theme Tune | Halloween Cartoons - Learn to Read and Spell for Kids | Alphablocks",
-          "publishedAt": "2026-10-18T11:00:04Z",
-          "durationSeconds": 735,
-          "thumbnail": "https://img.youtube.com/vi/ss3_AQ8ADwA/hqdefault.jpg"
         }
       ]
     },
