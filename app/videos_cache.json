@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:54:15.115Z",
+  "generatedAt": "2026-12-29T14:01:43.585Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -2739,6 +2739,13 @@
       "name": "Peekaboo Kidz",
       "videos": [
         {
+          "videoId": "UYdIfi8x2ew",
+          "title": "Best Learning Videos of 2026 | Hornet Sting, Vecna, Tongue-eating Louse & More | Dr. Binocs Show",
+          "publishedAt": "2026-12-29T12:29:05Z",
+          "durationSeconds": 2099,
+          "thumbnail": "https://img.youtube.com/vi/UYdIfi8x2ew/hqdefault.jpg"
+        },
+        {
           "videoId": "MJt-vS10wso",
           "title": "The Origin Story of the Snowman! ⛄ | Who Created first Snowman? | Snowmen History | Dr. Binocs Show",
           "publishedAt": "2026-12-25T12:30:38Z",
@@ -2940,13 +2947,6 @@
           "publishedAt": "2026-09-18T12:30:14Z",
           "durationSeconds": 341,
           "thumbnail": "https://img.youtube.com/vi/LHQVf1gaLI8/hqdefault.jpg"
-        },
-        {
-          "videoId": "hNzQXn4ujm0",
-          "title": "What If You Accidentally Swallowed a Maggot? 🐛 | Maggots Inside Human Body | Learn with Dr. Binocs",
-          "publishedAt": "2026-09-15T12:49:30Z",
-          "durationSeconds": 365,
-          "thumbnail": "https://img.youtube.com/vi/hNzQXn4ujm0/hqdefault.jpg"
         }
       ]
     },
