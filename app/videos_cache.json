@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:31:34.333Z",
+  "generatedAt": "2027-01-01T13:59:40.342Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -159,18 +159,18 @@
           "thumbnail": "https://img.youtube.com/vi/ns1tZQQaXg4/hqdefault.jpg"
         },
         {
-          "videoId": "daVO_JbUKSs",
-          "title": "@Numberblocks- #BacktoSchool | Level Three | All the Best Twenty Moments | FULL EPISODES",
-          "publishedAt": "2020-09-30T15:00:21Z",
-          "durationSeconds": 829,
-          "thumbnail": "https://img.youtube.com/vi/daVO_JbUKSs/hqdefault.jpg"
-        },
-        {
           "videoId": "ow6g9hJ1b2E",
           "title": "Numberblocks Maths Bonanza! | 2 Hour Compilation - Level 3 | 123 - Numbers Cartoon For Kids",
           "publishedAt": "2022-11-27T12:00:29Z",
           "durationSeconds": 8114,
           "thumbnail": "https://img.youtube.com/vi/ow6g9hJ1b2E/hqdefault.jpg"
+        },
+        {
+          "videoId": "daVO_JbUKSs",
+          "title": "@Numberblocks- #BacktoSchool | Level Three | All the Best Twenty Moments | FULL EPISODES",
+          "publishedAt": "2020-09-30T15:00:21Z",
+          "durationSeconds": 829,
+          "thumbnail": "https://img.youtube.com/vi/daVO_JbUKSs/hqdefault.jpg"
         },
         {
           "videoId": "bIIXohrQkkA",
@@ -362,6 +362,13 @@
       "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
       "name": "Nat Geo Kids",
       "videos": [
+        {
+          "videoId": "KgVmJGjX8TQ",
+          "title": "Helen of Troy & Spooky Snake Facts 🐍 | Greeking Out Podcast | S6 E2 FULL EP | Nat Geo Kids",
+          "publishedAt": "2027-01-01T13:00:10Z",
+          "durationSeconds": 1074,
+          "thumbnail": "https://img.youtube.com/vi/KgVmJGjX8TQ/hqdefault.jpg"
+        },
         {
           "videoId": "_g8iuGyEXos",
           "title": "We Built the World's Weirdest Bike | Mad Scientist Full Episode | Nat Geo Kids",
@@ -564,13 +571,6 @@
           "publishedAt": "2026-11-21T15:00:05Z",
           "durationSeconds": 7713,
           "thumbnail": "https://img.youtube.com/vi/OIEwaIhEOJI/hqdefault.jpg"
-        },
-        {
-          "videoId": "yCnIuD6IX08",
-          "title": "AD | Build Your Own Glow-In-The-Dark Scorpion Wall Crawler 🦂 | Nat Geo Kids",
-          "publishedAt": "2026-11-20T18:00:08Z",
-          "durationSeconds": 137,
-          "thumbnail": "https://img.youtube.com/vi/yCnIuD6IX08/hqdefault.jpg"
         }
       ]
     },
@@ -578,6 +578,13 @@
       "channelId": "UCPlwvN0w4qFSP1FllALB92w",
       "name": "Numberblocks",
       "videos": [
+        {
+          "videoId": "onbVCbqMKIA",
+          "title": "Let's Count to 10! | Learn to Count for Kids Compilation | Numberblocks",
+          "publishedAt": "2027-01-01T11:00:34Z",
+          "durationSeconds": 3771,
+          "thumbnail": "https://img.youtube.com/vi/onbVCbqMKIA/hqdefault.jpg"
+        },
         {
           "videoId": "g5gveaJmK9U",
           "title": "New Years Eve Countdown for Kids | Learn to Count for Kids Compilation | Numberblocks",
@@ -780,13 +787,6 @@
           "publishedAt": "2026-11-12T11:00:35Z",
           "durationSeconds": 3222,
           "thumbnail": "https://img.youtube.com/vi/i8HP2Btj7kk/hqdefault.jpg"
-        },
-        {
-          "videoId": "cNJK7uxJaU0",
-          "title": "Who Sent the Space Signal? | Learn to Count for Kids Compilation | Number Cartoon | Numberblocks",
-          "publishedAt": "2026-11-08T12:00:06Z",
-          "durationSeconds": 3477,
-          "thumbnail": "https://img.youtube.com/vi/cNJK7uxJaU0/hqdefault.jpg"
         }
       ]
     },
@@ -794,6 +794,13 @@
       "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
       "name": "Art for Kids Hub",
       "videos": [
+        {
+          "videoId": "wTGTcLB1odM",
+          "title": "Top 10 Drawing Lessons of 2026! 🎨 Art For Kids Hub",
+          "publishedAt": "2026-12-31T16:18:22Z",
+          "durationSeconds": 5211,
+          "thumbnail": "https://img.youtube.com/vi/wTGTcLB1odM/hqdefault.jpg"
+        },
         {
           "videoId": "Uf4JhcU7KhM",
           "title": "1 Hour of Happy New Year Drawing Fun! 🎉 Art For Kids Hub",
@@ -996,13 +1003,6 @@
           "publishedAt": "2026-10-26T15:35:37Z",
           "durationSeconds": 756,
           "thumbnail": "https://img.youtube.com/vi/EcVNQhah89Q/hqdefault.jpg"
-        },
-        {
-          "videoId": "bPzs8S3UB9Q",
-          "title": "How To Draw A Vampire Bat Holding A Pumpkin",
-          "publishedAt": "2026-10-23T15:17:38Z",
-          "durationSeconds": 603,
-          "thumbnail": "https://img.youtube.com/vi/bPzs8S3UB9Q/hqdefault.jpg"
         }
       ]
     },
@@ -2091,6 +2091,13 @@
       "name": "Alphablocks",
       "videos": [
         {
+          "videoId": "pCgoYYPxUFc",
+          "title": "New Year, New Stories! | Learn to Read and Spell for Kids Compilation | Alphablocks",
+          "publishedAt": "2027-01-01T12:00:33Z",
+          "durationSeconds": 2174,
+          "thumbnail": "https://img.youtube.com/vi/pCgoYYPxUFc/hqdefault.jpg"
+        },
+        {
           "videoId": "mSbQYd3jJ24",
           "title": "Sleepy Stories for Sleepy Kids | Learn to Read and Spell for Kids Compilation | Alphablocks",
           "publishedAt": "2026-12-27T11:00:21Z",
@@ -2292,13 +2299,6 @@
           "publishedAt": "2026-10-24T11:00:23Z",
           "durationSeconds": 585,
           "thumbnail": "https://img.youtube.com/vi/3bepWxmLSKg/hqdefault.jpg"
-        },
-        {
-          "videoId": "BkA8JKZf9qI",
-          "title": "60 Minutes of Halloween Fun! | Halloween Cartoons - Learn to Read and Spell for Kids | Alphablocks",
-          "publishedAt": "2026-10-23T11:00:13Z",
-          "durationSeconds": 3855,
-          "thumbnail": "https://img.youtube.com/vi/BkA8JKZf9qI/hqdefault.jpg"
         }
       ]
     },
@@ -2739,6 +2739,13 @@
       "name": "Peekaboo Kidz",
       "videos": [
         {
+          "videoId": "RCMOEP_DQ2A",
+          "title": "The History of Pasta | When and where was Pasta Invented? | The Twisted Story of Pasta | Dr. Binocs",
+          "publishedAt": "2027-01-01T12:30:12Z",
+          "durationSeconds": 391,
+          "thumbnail": "https://img.youtube.com/vi/RCMOEP_DQ2A/hqdefault.jpg"
+        },
+        {
           "videoId": "UYdIfi8x2ew",
           "title": "Best Learning Videos of 2026 | Hornet Sting, Vecna, Tongue-eating Louse & More | Dr. Binocs Show",
           "publishedAt": "2026-12-29T12:29:05Z",
@@ -2940,13 +2947,6 @@
           "publishedAt": "2026-09-22T12:42:44Z",
           "durationSeconds": 391,
           "thumbnail": "https://img.youtube.com/vi/-Y4BXKU-BNc/hqdefault.jpg"
-        },
-        {
-          "videoId": "LHQVf1gaLI8",
-          "title": "The Incredible Evolution of Dogs | How Humans Accidentally Created Dog? | How Wolves Became Dogs?",
-          "publishedAt": "2026-09-18T12:30:14Z",
-          "durationSeconds": 341,
-          "thumbnail": "https://img.youtube.com/vi/LHQVf1gaLI8/hqdefault.jpg"
         }
       ]
     },
