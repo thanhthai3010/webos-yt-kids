@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:59:40.342Z",
+  "generatedAt": "2027-01-02T12:41:20.218Z",
   "collections": [
     {
       "playlistId": "PL9swKX1PviEp_2zvFhOckDiICOBygnM9O",
@@ -579,6 +579,13 @@
       "name": "Numberblocks",
       "videos": [
         {
+          "videoId": "tQKzZAjn70M",
+          "title": "Pink Numberblocks? - Crazy Maths! | Learn to Count for Kids Compilation | Numberblocks",
+          "publishedAt": "2027-01-02T11:00:20Z",
+          "durationSeconds": 3761,
+          "thumbnail": "https://img.youtube.com/vi/tQKzZAjn70M/hqdefault.jpg"
+        },
+        {
           "videoId": "onbVCbqMKIA",
           "title": "Let's Count to 10! | Learn to Count for Kids Compilation | Numberblocks",
           "publishedAt": "2027-01-01T11:00:34Z",
@@ -780,13 +787,6 @@
           "publishedAt": "2026-11-13T11:00:34Z",
           "durationSeconds": 3759,
           "thumbnail": "https://img.youtube.com/vi/hw7DpKZdDBg/hqdefault.jpg"
-        },
-        {
-          "videoId": "i8HP2Btj7kk",
-          "title": "Super Duper Counting Games with the Numberblocks | Learn to Count for Kids | Numberblocks",
-          "publishedAt": "2026-11-12T11:00:35Z",
-          "durationSeconds": 3222,
-          "thumbnail": "https://img.youtube.com/vi/i8HP2Btj7kk/hqdefault.jpg"
         }
       ]
     },
@@ -794,6 +794,13 @@
       "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
       "name": "Art for Kids Hub",
       "videos": [
+        {
+          "videoId": "eg1zpgfzd30",
+          "title": "How To Draw 2027 Happy New Year Art Numbers!",
+          "publishedAt": "2027-01-01T16:43:45Z",
+          "durationSeconds": 689,
+          "thumbnail": "https://img.youtube.com/vi/eg1zpgfzd30/hqdefault.jpg"
+        },
         {
           "videoId": "wTGTcLB1odM",
           "title": "Top 10 Drawing Lessons of 2026! 🎨 Art For Kids Hub",
@@ -996,13 +1003,6 @@
           "publishedAt": "2026-10-27T16:00:35Z",
           "durationSeconds": 369,
           "thumbnail": "https://img.youtube.com/vi/cQvh1XLB2Ws/hqdefault.jpg"
-        },
-        {
-          "videoId": "EcVNQhah89Q",
-          "title": "How To Draw A Scarecrow Folding Surprise",
-          "publishedAt": "2026-10-26T15:35:37Z",
-          "durationSeconds": 756,
-          "thumbnail": "https://img.youtube.com/vi/EcVNQhah89Q/hqdefault.jpg"
         }
       ]
     },
@@ -1875,6 +1875,13 @@
       "name": "The Fable Cottage",
       "videos": [
         {
+          "videoId": "RtPOQKuTNtI",
+          "title": "El Oso y la Abeja — The Bear and the Bee in Spanish",
+          "publishedAt": "2027-01-01T22:24:55Z",
+          "durationSeconds": 235,
+          "thumbnail": "https://img.youtube.com/vi/RtPOQKuTNtI/hqdefault.jpg"
+        },
+        {
           "videoId": "PIcMbwAwfzs",
           "title": "Птичка и Кит ('The Bird and the Whale' in Russian)",
           "publishedAt": "2024-06-18T04:02:51Z",
@@ -2076,13 +2083,6 @@
           "publishedAt": "2020-02-13T22:19:41Z",
           "durationSeconds": 846,
           "thumbnail": "https://img.youtube.com/vi/e6MAfKu5j3M/hqdefault.jpg"
-        },
-        {
-          "videoId": "pbXh43FWxio",
-          "title": "Il Polletto Carletto - Chicken Little in Italian (with English subtitles)",
-          "publishedAt": "2019-10-29T02:24:26Z",
-          "durationSeconds": 415,
-          "thumbnail": "https://img.youtube.com/vi/pbXh43FWxio/hqdefault.jpg"
         }
       ]
     },
@@ -2090,6 +2090,13 @@
       "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
       "name": "Alphablocks",
       "videos": [
+        {
+          "videoId": "jIdUpA1-xt4",
+          "title": "2 HOURS of Alphablock O | Learn to Read and Spell for Kids Compilation | Alphablocks",
+          "publishedAt": "2027-01-02T12:00:36Z",
+          "durationSeconds": 7331,
+          "thumbnail": "https://img.youtube.com/vi/jIdUpA1-xt4/hqdefault.jpg"
+        },
         {
           "videoId": "pCgoYYPxUFc",
           "title": "New Year, New Stories! | Learn to Read and Spell for Kids Compilation | Alphablocks",
@@ -2292,13 +2299,6 @@
           "publishedAt": "2026-10-25T12:00:37Z",
           "durationSeconds": 1235,
           "thumbnail": "https://img.youtube.com/vi/kbxt9dljNgc/hqdefault.jpg"
-        },
-        {
-          "videoId": "3bepWxmLSKg",
-          "title": "The Wonderful Wizard of Az - An Alphalocks Dress Up Special | Halloween Cartoons | Alphablocks",
-          "publishedAt": "2026-10-24T11:00:23Z",
-          "durationSeconds": 585,
-          "thumbnail": "https://img.youtube.com/vi/3bepWxmLSKg/hqdefault.jpg"
         }
       ]
     },
